@@ -1,0 +1,664 @@
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏 — 𝐋𝐑𝐔 𝐂𝐚𝐜𝐡𝐞 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟒𝟔)
+
+My latest challenge was implementing 𝐋𝐑𝐔 𝐂𝐚𝐜𝐡𝐞 𝐢𝐧 𝐏𝐲𝐭𝐡𝐨𝐧 on LeetCode after learning and understanding the underlying concepts.
+
+I implemented it using two data structures to achieve efficient operations:
+
+🔹 𝐇𝐚𝐬𝐡𝐌𝐚𝐩 — 𝐟𝐨𝐫 𝐎(𝟏) 𝐚𝐯𝐞𝐫𝐚𝐠𝐞-𝐭𝐢𝐦𝐞 𝐤𝐞𝐲 𝐥𝐨𝐨𝐤𝐮𝐩𝐬.
+
+🔹 𝐃𝐨𝐮𝐛𝐥𝐲 𝐋𝐢𝐧𝐤𝐞𝐝 𝐋𝐢𝐬𝐭 — allows nodes to be moved and removed efficiently while maintaining usage order.
+
+Pointers had me second-guessing every update 😅, but mapping them to a HashMap made the whole solution click. This problem helped me understand more about 𝐧𝐨𝐝𝐞 𝐫𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞𝐬, 𝐩𝐨𝐢𝐧𝐭𝐞𝐫 𝐮𝐩𝐝𝐚𝐭𝐞𝐬, and 𝐡𝐨𝐰 𝐭𝐡𝐞 𝐨𝐫𝐝𝐞𝐫 𝐨𝐟 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐬 𝐦𝐚𝐭𝐭𝐞𝐫𝐬 when implementing a data structure correctly.
+
+I'm planning to keep sharing my progress as I solve more problems, learn new patterns, and improve my problem-solving skills.
+
+#Python #DSA #LeetCode #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐 — 𝐌𝐞𝐫𝐠𝐞 𝐈𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟓𝟔)
+
+Continuing my DSA journey, one problem and one concept at a time.
+
+I decided to solve 𝐌𝐞𝐫𝐠𝐞 𝐈𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 after a friend shared it as one of two coding questions they encountered in a recent 𝐀𝐦𝐚𝐳𝐨𝐧 𝐢𝐧𝐭𝐞𝐫𝐯𝐢𝐞𝐰. It was a good exercise in recognizing algorithmic patterns and refining my initial intuition.
+
+𝐓𝐡𝐞 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐒𝐨𝐫𝐭 + 𝐆𝐫𝐞𝐞𝐝𝐲
+
+🔹 𝐒𝐨𝐫𝐭 — Arrange intervals by their starting points.
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 — Check the current interval against the last merged interval.
+
+🔹 𝐌𝐞𝐫𝐠𝐞 𝐨𝐫 𝐀𝐩𝐩𝐞𝐧𝐝 — Extend the range if they overlap; otherwise, add a new interval.
+
+𝐊𝐞𝐲 𝐭𝐚𝐤𝐞𝐚𝐰𝐚𝐲: My initial instinct was to compare consecutive intervals (i - 1 and i) 😅, but the previous interval may not capture the full merged range. Using the 𝐨𝐮𝐭𝐩𝐮𝐭 𝐥𝐢𝐬𝐭 𝐢𝐭𝐬𝐞𝐥𝐟 𝐚𝐬 𝐚𝐧 𝐚𝐜𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐨𝐫 lets us build the result in a 𝐬𝐢𝐧𝐠𝐥𝐞 𝐩𝐚𝐬𝐬 after sorting.
+
+#Python #DSA #Amazon #GreedyAlgorithms #InterviewPreparation #LeetCode #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑 — 𝐆𝐫𝐞𝐞𝐝𝐲 𝐀𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦𝐬 𝐢𝐧 𝐏𝐲𝐭𝐡𝐨𝐧
+
+Continuing from yesterday's Merge Intervals problem, here's the 𝐬𝐞𝐜𝐨𝐧𝐝 𝐜𝐨𝐝𝐢𝐧𝐠 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 my friend shared from their recent Amazon interview.
+
+The problem was to find the maximum number of subjects a student could pass by optimally distributing a limited number of additional questions.
+
+𝐌𝐲 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐆𝐫𝐞𝐞𝐝𝐲 + 𝐒𝐨𝐫𝐭𝐢𝐧𝐠
+
+🔹 𝐂𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐞 𝐭𝐡𝐞 𝐝𝐞𝐟𝐢𝐜𝐢𝐭 — find the additional questions required for each subject.
+
+🔹 𝐒𝐨𝐫𝐭 — arrange the deficits in ascending order.
+
+🔹 𝐀𝐥𝐥𝐨𝐜𝐚𝐭𝐞 𝐠𝐫𝐞𝐞𝐝𝐢𝐥𝐲 — satisfy the smallest deficits first, stopping when the remaining budget isn't enough for the next subject.
+
+𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐚𝐭𝐭𝐞𝐫𝐧: This approach is closely related to 𝑳𝒆𝒆𝒕𝑪𝒐𝒅𝒆 1833 — 𝑴𝒂𝒙𝒊𝒎𝒖𝒎 𝑰𝒄𝒆 𝑪𝒓𝒆𝒂𝒎 𝑩𝒂𝒓𝒔. The problem statements differ, but both use sorting and greedy allocation to maximize the number of choices within a limited budget.
+
+𝐊𝐞𝐲 𝐭𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Recognizing a familiar algorithmic pattern can help us approach a new problem in a different context.
+
+#Python #DSA #Amazon #GreedyAlgorithms #InterviewPreparation #LeetCode #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟒 — 𝐍𝐨𝐧-𝐨𝐯𝐞𝐫𝐥𝐚𝐩𝐩𝐢𝐧𝐠 𝐈𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒𝟑𝟓)
+
+Continuing my DSA journey, I worked on another interval problem — but this time, the goal wasn't to merge intervals. It was to find the 𝐦𝐢𝐧𝐢𝐦𝐮𝐦 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐢𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 𝐭𝐨 𝐫𝐞𝐦𝐨𝐯𝐞 so that the remaining intervals don't overlap.
+
+What made this problem interesting was exploring two greedy approaches.
+
+𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝟏: 𝐒𝐨𝐫𝐭 𝐛𝐲 𝐒𝐭𝐚𝐫𝐭 𝐓𝐢𝐦𝐞
+
+🔹 Process intervals in ascending order of their starting points.
+
+🔹 When intervals overlap, keep the one that ends earlier and count the other for removal, leaving more room for subsequent intervals.
+
+𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝟐: 𝐒𝐨𝐫𝐭 𝐛𝐲 𝐄𝐧𝐝 𝐓𝐢𝐦𝐞
+
+🔹 Process intervals in ascending order of their ending points.
+
+🔹 Greedily select non-overlapping intervals, skipping those that overlap with the last selected interval. The minimum removals are then 𝑙𝑒𝑛(𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙𝑠) - 𝑘𝑒𝑝𝑡.
+
+𝐊𝐞𝐲 𝐭𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Both approaches use greedy reasoning, and have a time complexity of 𝐎(𝐧 𝐥𝐨𝐠 𝐧) due to sorting, but sorting by end time makes the optimal choice especially clear.
+
+Exploring multiple approaches helped me understand not just how to solve the problem, but 𝐰𝐡𝐲 𝐭𝐡𝐞 𝐠𝐫𝐞𝐞𝐝𝐲 𝐜𝐡𝐨𝐢𝐜𝐞 𝐰𝐨𝐫𝐤𝐬.
+
+#Python #DSA #LeetCode #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟓 — 𝐈𝐧𝐬𝐞𝐫𝐭 𝐈𝐧𝐭𝐞𝐫𝐯𝐚𝐥 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟓𝟕)
+
+Continuing my interval-problem practice, this time the challenge was to insert a new interval into a sorted list while merging any overlapping intervals.
+
+𝐌𝐲 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡:
+
+🔹 𝐀𝐝𝐝 𝐩𝐫𝐞𝐜𝐞𝐝𝐢𝐧𝐠 𝐢𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 — append intervals that end before the new interval begins.
+
+🔹 𝐌𝐞𝐫𝐠𝐞 𝐨𝐯𝐞𝐫𝐥𝐚𝐩𝐩𝐢𝐧𝐠 𝐢𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 — update the new interval's start and end to cover all overlapping intervals.
+
+🔹 𝐀𝐩𝐩𝐞𝐧𝐝 𝐭𝐡𝐞 𝐫𝐞𝐬𝐮𝐥𝐭 𝐚𝐧𝐝 𝐫𝐞𝐦𝐚𝐢𝐧𝐢𝐧𝐠 𝐢𝐧𝐭𝐞𝐫𝐯𝐚𝐥𝐬 — add the merged interval, followed by all intervals that come after it.
+
+𝐊𝐞𝐲 𝐭𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Since the input intervals are already sorted, we can process them in a 𝐬𝐢𝐧𝐠𝐥𝐞 𝐩𝐚𝐬𝐬 (𝐎(𝐧)) without sorting again. The problem naturally breaks into three phases: 𝐚𝐝𝐝, 𝐦𝐞𝐫𝐠𝐞, and 𝐚𝐩𝐩𝐞𝐧𝐝.
+
+This is another step in recognizing and understanding 𝐠𝐫𝐞𝐞𝐝𝐲 𝐚𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦 𝐩𝐚𝐭𝐭𝐞𝐫𝐧𝐬.
+
+#Python #DSA #LeetCode #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+☁️ 𝐁𝐮𝐢𝐥𝐝𝐞𝐫'𝐬 𝐋𝐨𝐠 #𝟏 — 𝐓𝐞𝐫𝐌𝐢𝐧𝐝: 𝐁𝐫𝐢𝐧𝐠𝐢𝐧𝐠 𝐍𝐚𝐭𝐮𝐫𝐚𝐥 𝐋𝐚𝐧𝐠𝐮𝐚𝐠𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐋𝐢𝐧𝐮𝐱 𝐓𝐞𝐫𝐦𝐢𝐧𝐚𝐥 🐧
+
+What if we could interact with Linux command-line tools using natural language?
+
+That's the idea behind 𝐓𝐞𝐫𝐌𝐢𝐧𝐝, a personal project I've been building to explore natural-language-to-shell command assistance.
+
+𝐖𝐡𝐚𝐭 𝐦𝐚𝐤𝐞𝐬 𝐢𝐭 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐢𝐧𝐠?
+
+🔹 𝐂𝐥𝐨𝐮𝐝 𝐃𝐞𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭 — 𝐀𝐖𝐒 𝐄𝐂𝟐: Hosting the backend and connecting it to my local Linux CLI over HTTPS.
+
+🔹 𝐈𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐚𝐬 𝐂𝐨𝐝𝐞 — 𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦: Provisioning and managing the cloud infrastructure.
+
+🔹 𝐂𝐨𝐧𝐭𝐚𝐢𝐧𝐞𝐫𝐢𝐬𝐚𝐭𝐢𝐨𝐧 — 𝐃𝐨𝐜𝐤𝐞𝐫: Packaging the backend and its ML dependencies into a deployable container.
+
+🔹 𝐑𝐞𝐯𝐞𝐫𝐬𝐞 𝐏𝐫𝐨𝐱𝐲 & 𝐇𝐓𝐓𝐏𝐒 — 𝐍𝐠𝐢𝐧𝐱: Routing requests through my custom API domain over a secure connection.
+
+🔹 𝐇𝐲𝐛𝐫𝐢𝐝 𝐍𝐋𝐏 𝐄𝐧𝐠𝐢𝐧𝐞 — 𝐅𝐀𝐈𝐒𝐒 + 𝐓𝟓-𝐁𝐚𝐬𝐞: Retrieving relevant shell-command examples and generating candidate commands when retrieval confidence is low.
+
+The CLI sends a natural-language request to the backend, displays the suggested command, and asks for confirmation before executing it locally.
+
+Building TerMind gave me an opportunity to connect application logic with infrastructure, deployment, and the Linux environment I enjoy working in.
+
+There's still plenty to learn and improve. I'm continuing to learn by experimenting, building practical projects, and exploring how applications, infrastructure, and systems work together.
+
+This is the direction I want to keep pursuing: learning by building and deepening my understanding of Linux, cloud technologies, and the systems behind applications.
+
+🔗 𝐆𝐢𝐭𝐇𝐮𝐛: https://github.com/borarohithkumar/TerMind-CLI
+
+#DevOps #CloudComputing #AWS #Terraform #Docker #Git #Linux #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟔 — 𝐌𝐢𝐧𝐢𝐦𝐮𝐦 𝐍𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐀𝐫𝐫𝐨𝐰𝐬 𝐭𝐨 𝐁𝐮𝐫𝐬𝐭 𝐁𝐚𝐥𝐥𝐨𝐨𝐧𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒𝟓𝟐)
+
+Continuing my interval-problem practice, this time the challenge was to find the minimum number of arrows needed to burst all balloons. Each balloon spans a horizontal range, and an arrow shot vertically can burst every balloon it intersects.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐆𝐫𝐞𝐞𝐝𝐲 + 𝐒𝐨𝐫𝐭𝐢𝐧𝐠 𝐛𝐲 𝐄𝐧𝐝 𝐏𝐨𝐢𝐧𝐭
+
+🔹 𝐒𝐨𝐫𝐭 — arrange the balloons by their ending coordinates.
+
+🔹 𝐒𝐡𝐨𝐨𝐭 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐚𝐫𝐫𝐨𝐰 — place it at the end of the earliest-ending balloon.
+
+🔹 𝐑𝐞𝐮𝐬𝐞 𝐨𝐫 𝐚𝐝𝐝 — if the next balloon starts at or before the current arrow position, the same arrow bursts it. Otherwise, shoot a new arrow at that balloon's ending coordinate.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Choosing the earliest ending position helps each arrow burst as many overlapping balloons as possible. Sorting dominates the time complexity of 𝐎(𝐧 𝐥𝐨𝐠 𝐧).
+
+This connects naturally to 𝑳𝑪 435 — 𝑵𝒐𝒏-𝒐𝒗𝒆𝒓𝒍𝒂𝒑𝒑𝒊𝒏𝒈 𝑰𝒏𝒕𝒆𝒓𝒗𝒂𝒍𝒔. Both use interval sorting and greedy reasoning, but their objectives differ: one minimises removals, while the other minimises arrows.
+
+#Python #DSA #LeetCode #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟕 — 𝐑𝐞𝐦𝐨𝐯𝐞 𝐃𝐮𝐩𝐥𝐢𝐜𝐚𝐭𝐞𝐬 𝐟𝐫𝐨𝐦 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟔)
+
+Continuing my DSA journey, this time focusing on modifying a sorted array in-place while keeping only one occurrence of each value.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐓𝐰𝐨 𝐏𝐨𝐢𝐧𝐭𝐞𝐫𝐬
+
+🔹 𝐑𝐞𝐚𝐝 — scan the array from left to right using a read pointer.
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 — check whether the current value differs from the previous value.
+
+🔹 𝐖𝐫𝐢𝐭𝐞 𝐢𝐧-𝐩𝐥𝐚𝐜𝐞 — when a new unique value is found, write it at the next available position and advance the write pointer.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Since the array is sorted, duplicates are adjacent. Comparing neighbouring elements lets us keep each unique value in a 𝐬𝐢𝐧𝐠𝐥𝐞 𝐩𝐚𝐬𝐬 — 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, without creating another array.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟖 — 𝐌𝐞𝐫𝐠𝐞 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟖𝟖)
+
+Although labelled Easy, solving the in-place follow-up felt more like a 𝐌𝐞𝐝𝐢𝐮𝐦 𝐩𝐫𝐨𝐛𝐥𝐞𝐦 to me. 😅 It challenged me to think more carefully about pointer movement, overwriting values, and simplifying conditional logic.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐓𝐡𝐫𝐞𝐞 𝐏𝐨𝐢𝐧𝐭𝐞𝐫𝐬
+
+🔹 𝒍 — points to the last valid element in 𝒏𝒖𝒎𝒔1.
+
+🔹 𝒓 — points to the last element in 𝒏𝒖𝒎𝒔2.
+
+🔹 𝒘 — points to the last available position in 𝒏𝒖𝒎𝒔1.
+
+Instead of shifting elements forward and risking overwriting values that still need to be processed, I merged the arrays from the back. At each step, I placed the larger element at 𝒘 and moved the corresponding pointer backwards.
+
+One challenge was combining the conditions into a simpler 𝒊𝒇-𝒆𝒍𝒔𝒆 structure, using 𝒏𝒖𝒎𝒔2 as the fallback when 𝒏𝒖𝒎𝒔1 had no valid elements left or its current element wasn't larger.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Processing from the back prevents overwriting unprocessed values and achieves 𝐎(𝐦 + 𝐧) 𝐭𝐢𝐦𝐞 𝐰𝐢𝐭𝐡 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞. Sometimes, the direction of processing makes all the difference.
+
+Another problem, another pattern understood. Continuing to learn, solve, and share.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟗 — 𝐌𝐚𝐱𝐢𝐦𝐮𝐦 𝐒𝐮𝐛𝐚𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟓𝟑)
+
+This problem was a good reminder that the right running state can turn a problem that seems to require checking many subarrays into a single pass.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐊𝐞𝐞𝐩 𝐨𝐫 𝐑𝐞𝐬𝐭𝐚𝐫𝐭?
+
+🔹 𝒄 tracks the maximum sum of a subarray ending at the current element.
+
+🔹 At each element, I choose between starting a new subarray or extending the previous one.
+
+🔹 𝑪𝒐𝒓𝒆 𝒊𝒏𝒕𝒖𝒊𝒕𝒊𝒐𝒏: If the previous running sum is negative, carrying it forward only reduces the current sum. So, I discard it and start fresh from the current element.
+
+🔹 𝒎 keeps track of the maximum sum found so far. Initializing both 𝒄 and 𝒎 with 𝒏𝒖𝒎𝒔[0] also handles arrays containing only negative numbers.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Kadane’s algorithm makes this local decision at each element, finding the maximum subarray sum in 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, without checking every possible subarray.
+
+#Python #DSA #LeetCode #KadaneAlgorithm #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟎 — 𝐁𝐞𝐬𝐭 𝐓𝐢𝐦𝐞 𝐭𝐨 𝐁𝐮𝐲 𝐚𝐧𝐝 𝐒𝐞𝐥𝐥 𝐒𝐭𝐨𝐜𝐤 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟐𝟏)
+
+This problem explores how maintaining the right information while traversing an array can help find the best outcome without checking every possible combination.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐆𝐫𝐞𝐞𝐝𝐲 + 𝐎𝐧𝐞 𝐏𝐚𝐬𝐬
+
+🔹 𝒎𝒊𝒏𝑷𝒓𝒊𝒄𝒆 tracks the lowest stock price encountered so far.
+
+🔹 For each day, calculate the profit if I sell at the current price, using the minimum price seen before or on that day.
+
+🔹 Update 𝒎𝒂𝒙𝑷𝒓𝒐𝒇𝒊𝒕 whenever a better profit is found.
+
+🔹 Update 𝒎𝒊𝒏𝑷𝒓𝒊𝒄𝒆 to keep track of the best buying opportunity for the upcoming days.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: By maintaining the minimum buying price while scanning from left to right, we can find the maximum possible profit in 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, while ensuring the buying day comes before the selling day.
+
+#Python #DSA #LeetCode #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟏 — 𝐑𝐞𝐩𝐥𝐚𝐜𝐞 𝐄𝐥𝐞𝐦𝐞𝐧𝐭𝐬 𝐰𝐢𝐭𝐡 𝐆𝐫𝐞𝐚𝐭𝐞𝐬𝐭 𝐄𝐥𝐞𝐦𝐞𝐧𝐭 𝐨𝐧 𝐑𝐢𝐠𝐡𝐭 𝐒𝐢𝐝𝐞 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟐𝟗𝟗)
+
+Sometimes, changing the direction of traversal makes a problem much simpler.
+
+The task is to replace every element with the greatest element among the elements to its right, and replace the last element with -1.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐑𝐢𝐠𝐡𝐭-𝐭𝐨-𝐋𝐞𝐟𝐭 𝐓𝐫𝐚𝐯𝐞𝐫𝐬𝐚𝐥
+
+🔹 Start from the last element and move towards the beginning.
+
+🔹 Maintain 𝒎 as the greatest original value seen so far on the right.
+
+🔹 Replace the current element with 𝒎, then update 𝒎 using the current element's original value.
+
+🔹 Initialize 𝒎 = -1 to naturally handle the last element.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: When a problem asks about elements to the right, a right-to-left traversal with a running maximum can avoid nested loops and extra arrays, achieving 𝑶(𝒏) 𝒕𝒊𝒎𝒆 𝒂𝒏𝒅 𝑶(1) 𝒂𝒖𝒙𝒊𝒍𝒊𝒂𝒓𝒚 𝒔𝒑𝒂𝒄𝒆.
+
+#Python #DSA #LeetCode #SuffixMaximum #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟐 — 𝐏𝐫𝐨𝐝𝐮𝐜𝐭 𝐨𝐟 𝐀𝐫𝐫𝐚𝐲 𝐄𝐱𝐜𝐞𝐩𝐭 𝐒𝐞𝐥𝐟 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟑𝟖)
+
+The challenge here is to calculate the product of all elements except the current one, 𝒘𝒊𝒕𝒉𝒐𝒖𝒕 𝒖𝒔𝒊𝒏𝒈 𝒅𝒊𝒗𝒊𝒔𝒊𝒐𝒏. This makes it an interesting exercise in 𝒄𝒐𝒎𝒃𝒊𝒏𝒊𝒏𝒈 𝒊𝒏𝒇𝒐𝒓𝒎𝒂𝒕𝒊𝒐𝒏 𝒇𝒓𝒐𝒎 𝒃𝒐𝒕𝒉 𝒔𝒊𝒅𝒆𝒔 of an array.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐏𝐫𝐞𝐟𝐢𝐱 + 𝐒𝐮𝐟𝐟𝐢𝐱
+
+🔹 𝐅𝐢𝐫𝐬𝐭 𝐩𝐚𝐬𝐬 — 𝐏𝐫𝐞𝐟𝐢𝐱: Traverse from left to right. Store the product of all elements before the current index in the output array.
+
+🔹 𝐒𝐞𝐜𝐨𝐧𝐝 𝐩𝐚𝐬𝐬 — 𝐒𝐮𝐟𝐟𝐢𝐱: Traverse from right to left. Multiply each output value by the product of all elements after the current index.
+
+🔹 Update the running suffix product after processing each position.
+
+The output array itself stores the prefix products, so there is no need for separate prefix and suffix arrays.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Combining prefix and suffix information gives us an efficient solution in 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding the output array. It also handles zeros naturally without any special cases.
+
+#Python #DSA #LeetCode #PrefixProduct #SuffixProduct #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟑 — 𝐕𝐚𝐥𝐢𝐝 𝐀𝐧𝐚𝐠𝐫𝐚𝐦 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟒𝟐)
+
+The challenge here is to determine whether two strings contain exactly the same characters with the same frequencies, without sorting them.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐅𝐢𝐱𝐞𝐝-𝐒𝐢𝐳𝐞 𝐅𝐫𝐞𝐪𝐮𝐞𝐧𝐜𝐲 𝐀𝐫𝐫𝐚𝐲
+
+🔹 First, compare the lengths. If they differ, the strings cannot be anagrams.
+
+🔹 Create an array of 26 counters, one for each lowercase English letter.
+
+🔹 Traverse both strings together:
+- Increment the count for the character in 𝒔.
+- Decrement the count for the character in 𝒕.
+
+🔹 Finally, check whether every counter is zero. If so, both strings have identical character frequencies.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: When working with a fixed character set, a frequency array provides an efficient alternative to sorting or using a hash map, achieving 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #Hashing #FrequencyCounting #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟒 — 𝐆𝐫𝐨𝐮𝐩 𝐀𝐧𝐚𝐠𝐫𝐚𝐦𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒𝟗)
+
+Continuing my hashing journey! After checking character frequencies to determine whether two strings are anagrams, this problem takes the same idea a step further: grouping words with identical character frequencies.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐇𝐚𝐬𝐡 𝐌𝐚𝐩 + 𝐅𝐫𝐞𝐪𝐮𝐞𝐧𝐜𝐲 𝐂𝐨𝐮𝐧𝐭
+
+🔹 For each word, create a frequency array of size 26 to count each lowercase English letter.
+
+🔹 Convert the array into a tuple so it can be used as an immutable dictionary key.
+
+🔹 Use this tuple as the word's frequency signature. Anagrams produce identical signatures.
+
+🔹 Group words with the same signature using a hash map.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Instead of comparing words directly, we can group anagrams using their frequency signatures in 𝐎(𝐍 × 𝐊) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝐍 × 𝐊) 𝐬𝐩𝐚𝐜𝐞, where N is the number of words and K is the maximum word length.
+
+#Python #DSA #LeetCode #Hashing #FrequencyCounting #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟓 — 𝐒𝐮𝐛𝐚𝐫𝐫𝐚𝐲 𝐒𝐮𝐦 𝐄𝐪𝐮𝐚𝐥𝐬 𝐊 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟓𝟔𝟎)
+
+Continuing my exploration of prefix sums, this problem takes the concept a step further by using previous prefix sums to count contiguous subarrays that add up to a target.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐏𝐫𝐞𝐟𝐢𝐱 𝐒𝐮𝐦 + 𝐅𝐫𝐞𝐪𝐮𝐞𝐧𝐜𝐲 𝐂𝐨𝐮𝐧𝐭𝐢𝐧𝐠
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 — Maintain a hash map of prefix sums and their frequencies, starting with {0: 1} to account for subarrays beginning at index zero.
+
+🔹 𝐂𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐞 — Maintain a running prefix sum while traversing the array.
+
+🔹 𝐅𝐢𝐧𝐝 𝐌𝐚𝐭𝐜𝐡𝐞𝐬 — Check whether 𝒑𝒓𝒆𝒇𝒊𝒙_𝒔𝒖𝒎 - 𝒌 exists in the hash map. Its frequency gives the number of valid subarrays ending at the current position.
+
+🔹 𝐔𝐩𝐝𝐚𝐭𝐞 — Add the current prefix sum to the hash map, increasing its frequency for future iterations.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Tracking the frequencies of previous prefix sums makes it possible to count matching subarrays in 𝐎(𝐧) 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝐧) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞. Unlike a standard sliding-window approach, this also works with negative numbers.
+
+#Python #DSA #LeetCode #PrefixSum #HashMap #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟔 — 𝐒𝐞𝐚𝐫𝐜𝐡 𝐈𝐧𝐬𝐞𝐫𝐭 𝐏𝐨𝐬𝐢𝐭𝐢𝐨𝐧 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟑𝟓)
+
+Binary Search is commonly used to find an element in a sorted array. But what if the target isn't present?
+
+This problem adds an interesting twist: instead of simply reporting that the target wasn't found, we need to find the exact position where it should be inserted.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 — Set 𝒍 = 0 and 𝒉 = 𝒍𝒆𝒏(𝒏𝒖𝒎𝒔) - 1 to define the search range.
+
+🔹 𝐅𝐢𝐧𝐝 𝐭𝐡𝐞 𝐌𝐢𝐝𝐝𝐥𝐞 — Calculate the middle index using (𝒍 + 𝒉) // 2.
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐚𝐧𝐝 𝐍𝐚𝐫𝐫𝐨𝐰 — If the middle element equals the target, return its index. If it's smaller, search the right half; otherwise, search the left half.
+
+🔹 𝐃𝐞𝐭𝐞𝐫𝐦𝐢𝐧𝐞 𝐭𝐡𝐞 𝐏𝐨𝐬𝐢𝐭𝐢𝐨𝐧 — When the search range becomes empty (𝒍 > 𝒉), return 𝒍. At this point, it marks the first position where the target can be inserted without disturbing the sorted order.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Binary Search can do more than locate existing elements. Its final search boundary can reveal the correct insertion position, achieving 𝐎(𝐥𝐨𝐠 𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #BinarySearch #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟕 — 𝐒𝐞𝐚𝐫𝐜𝐡 𝐢𝐧 𝐑𝐨𝐭𝐚𝐭𝐞𝐝 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟑𝟑)
+
+Binary Search works on sorted arrays, but how do we apply it when the array has been rotated?
+
+The key is that 𝐚𝐭 𝐥𝐞𝐚𝐬𝐭 𝐨𝐧𝐞 𝐡𝐚𝐥𝐟 𝐨𝐟 𝐭𝐡𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐬𝐞𝐚𝐫𝐜𝐡 𝐫𝐚𝐧𝐠𝐞 𝐢𝐬 𝐚𝐥𝐰𝐚𝐲𝐬 𝐬𝐨𝐫𝐭𝐞𝐝, giving us enough information to narrow down the search.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐌𝐨𝐝𝐢𝐟𝐢𝐞𝐝 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 — Set 𝒍 = 0 and 𝒉 = 𝒍𝒆𝒏(𝒏𝒖𝒎𝒔) - 1 to define the search range.
+
+🔹 𝐅𝐢𝐧𝐝 𝐭𝐡𝐞 𝐌𝐢𝐝𝐝𝐥𝐞 — Calculate 𝒎 = (𝒍 + 𝒉) // 2. If 𝒏𝒖𝒎𝒔[𝒎] equals the 𝒕𝒂𝒓𝒈𝒆𝒕, return 𝒎.
+
+🔹 𝐈𝐝𝐞𝐧𝐭𝐢𝐟𝐲 𝐭𝐡𝐞 𝐒𝐨𝐫𝐭𝐞𝐝 𝐇𝐚𝐥𝐟 — If 𝒏𝒖𝒎𝒔[𝒍] <= 𝒏𝒖𝒎𝒔[𝒎], the left half is sorted; otherwise, the right half is sorted.
+
+🔹 𝐍𝐚𝐫𝐫𝐨𝐰 𝐭𝐡𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 — Check whether the target falls within the sorted half's range. If it does, search that half; otherwise, eliminate it and continue with the other half.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: We don't need to find the rotation point explicitly. By identifying which half can be safely discarded at each step, we achieve 𝐎(𝐥𝐨𝐠 𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #BinarySearch #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟖 — 𝐅𝐢𝐧𝐝 𝐌𝐢𝐧𝐢𝐦𝐮𝐦 𝐢𝐧 𝐑𝐨𝐭𝐚𝐭𝐞𝐝 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟓𝟑)
+
+A rotated sorted array gives us an interesting Binary Search challenge: how do we find its minimum element without sorting the array again?
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐌𝐨𝐝𝐢𝐟𝐢𝐞𝐝 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 — Set 𝒍 = 0 and 𝒉 = 𝒍𝒆𝒏(𝒏𝒖𝒎𝒔) - 1 to define the search range.
+
+🔹 𝐅𝐢𝐧𝐝 𝐭𝐡𝐞 𝐌𝐢𝐝𝐝𝐥𝐞 — Calculate 𝒎 = (𝒍 + 𝒉) // 2.
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 — If 𝒏𝒖𝒎𝒔[𝒎] > 𝒏𝒖𝒎𝒔[𝒉], the minimum lies in the right half, so move 𝒍 to 𝒎 + 1. Otherwise, the minimum is at 𝒎 or somewhere in the left half, so move 𝒉 to 𝒎.
+
+🔹 𝐂𝐨𝐧𝐯𝐞𝐫𝐠𝐞 — Continue until 𝒍 == 𝒉. That index holds the minimum element.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Comparing the middle and rightmost elements lets us narrow the search without explicitly locating the rotation point, achieving 𝐎(𝐥𝐨𝐠 𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #BinarySearch #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟏𝟗 — 𝐊𝐨𝐤𝐨 𝐄𝐚𝐭𝐢𝐧𝐠 𝐁𝐚𝐧𝐚𝐧𝐚𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟖𝟕𝟓)
+
+What if Binary Search isn't used to find an element, but to determine the minimum value that satisfies a given condition?
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐨𝐧 𝐭𝐡𝐞 𝐀𝐧𝐬𝐰𝐞𝐫
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 — Set the search range from 1 to 𝒎𝒂𝒙(𝒑𝒊𝒍𝒆𝒔), representing the possible eating speeds.
+
+🔹 𝐓𝐞𝐬𝐭 𝐚 𝐂𝐚𝐧𝐝𝐢𝐝𝐚𝐭𝐞 — Calculate the hours required for each pile using ceiling division, then add them to get the total time at speed 𝒌.
+
+🔹 𝐂𝐡𝐞𝐜𝐤 𝐭𝐡𝐞 𝐂𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧 — If the total hours are within the limit 𝒉, the speed is valid. Store it as a possible answer and search for a smaller speed by moving 𝒓 to 𝒌 - 1.
+
+🔹 𝐍𝐚𝐫𝐫𝐨𝐰 𝐭𝐡𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 — Otherwise, the speed is too slow, so increase it by moving 𝒍 to 𝒌 + 1. Continue until the minimum valid speed is found.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: As the eating speed increases, the total time never increases. This monotonic relationship allows us to find the minimum valid speed in 𝐎(𝐧 𝐥𝐨𝐠 𝐦) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #BinarySearchOnAnswer #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟎 — 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐨𝐧 𝐀𝐧𝐬𝐰𝐞𝐫: 𝐌𝐢𝐧𝐢𝐦𝐮𝐦 𝐓𝐢𝐦𝐞
+
+Continuing my Binary Search journey, here's a coding question I encountered during an 𝐈𝐧𝐟𝐢𝐧𝐢𝐭𝐞 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐒𝐨𝐥𝐮𝐭𝐢𝐨𝐧𝐬 𝐢𝐧𝐭𝐞𝐫𝐯𝐢𝐞𝐰 𝐜𝐨𝐧𝐝𝐮𝐜𝐭𝐞𝐝 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐇𝐢𝐫𝐞𝐏𝐫𝐨.
+
+The problem was to find the minimum time required to process a given number of people across multiple desks. I implemented it using two approaches: 𝐌𝐢𝐧-𝐇𝐞𝐚𝐩 and 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐨𝐧 𝐓𝐢𝐦𝐞.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐨𝐧 𝐀𝐧𝐬𝐰𝐞𝐫
+
+🔹 𝐃𝐞𝐟𝐢𝐧𝐞 𝐭𝐡𝐞 𝐬𝐞𝐚𝐫𝐜𝐡 𝐫𝐚𝐧𝐠𝐞 — From the fastest desk's processing time to the time it would take that desk to process everyone.
+
+🔹 𝐂𝐡𝐞𝐜𝐤 𝐚 𝐜𝐚𝐧𝐝𝐢𝐝𝐚𝐭𝐞 𝐭𝐢𝐦𝐞 — For a given time 𝒎𝒊𝒅, calculate the total number of people processed using 𝒔𝒖𝒎(𝒎𝒊𝒅 // 𝒕 𝒇𝒐𝒓 𝒕 𝒊𝒏 𝒕𝒊𝒎𝒆𝒔).
+
+🔹 𝐍𝐚𝐫𝐫𝐨𝐰 𝐭𝐡𝐞 𝐬𝐞𝐚𝐫𝐜𝐡 — If the total reaches the target, save 𝒎𝒊𝒅 and search for a smaller valid time. Otherwise, increase the candidate time.
+
+🔹 𝐅𝐢𝐧𝐝 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐦𝐮𝐦 — Continue until the smallest feasible time is identified.
+
+𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐚𝐭𝐭𝐞𝐫𝐧: I practised the same approach with 𝑳𝒆𝒆𝒕𝑪𝒐𝒅𝒆 2187 — 𝑴𝒊𝒏𝒊𝒎𝒖𝒎 𝑻𝒊𝒎𝒆 𝒕𝒐 𝑪𝒐𝒎𝒑𝒍𝒆𝒕𝒆 𝑻𝒓𝒊𝒑𝒔. Although the problem statements differ, both rely on checking how much work can be completed within a given time.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: When a candidate time can be checked efficiently and feasibility changes monotonically, Binary Search on Answer can avoid simulating every individual completion. The Binary Search approach takes 𝐎(𝐝 𝐥𝐨𝐠 𝐔) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, compared with 𝐎(𝐏 𝐥𝐨𝐠 𝐝) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝐝) 𝐬𝐩𝐚𝐜𝐞 for Min-Heap, where d is the number of desks or buses, U is the upper time bound, and P is the number of people.
+
+#Python #DSA #InfiniteComputerSolutions #BinarySearchOnAnswer #MinHeap #InterviewPreparation #LeetCode #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟏 — 𝐒𝐞𝐚𝐫𝐜𝐡 𝐚 𝟐𝐃 𝐌𝐚𝐭𝐫𝐢𝐱 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟕𝟒)
+
+Binary Search is usually applied to sorted 1D arrays. But what if the input is a 2D matrix?
+
+When the rows and columns follow a globally sorted order, we can treat the entire matrix as a virtual 1D array and apply Binary Search directly.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐰𝐢𝐭𝐡 𝐈𝐧𝐝𝐞𝐱 𝐌𝐚𝐩𝐩𝐢𝐧𝐠
+
+🔹 𝐃𝐞𝐟𝐢𝐧𝐞 𝐭𝐡𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐑𝐚𝐧𝐠𝐞 — Treat the matrix as a virtual 1D array with indices ranging from 0 to (𝒓𝒐𝒘𝒔 × 𝒄𝒐𝒍𝒖𝒎𝒏𝒔) - 1.
+
+🔹 𝐅𝐢𝐧𝐝 𝐭𝐡𝐞 𝐌𝐢𝐝𝐝𝐥𝐞 — Calculate the middle index using 𝒎𝒊𝒅 = (𝒍 + 𝒓) // 2.
+
+🔹 𝐌𝐚𝐩 𝐭𝐡𝐞 𝐈𝐧𝐝𝐞𝐱 — Convert the virtual 1D index into actual matrix coordinates:
+
+- Row index: 𝒎𝒊𝒅 // 𝒄𝒐𝒍𝒖𝒎𝒏𝒔
+- Column index: 𝒎𝒊𝒅 % 𝒄𝒐𝒍𝒖𝒎𝒏𝒔
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐚𝐧𝐝 𝐍𝐚𝐫𝐫𝐨𝐰 — If the element matches the target, return 𝑻𝒓𝒖𝒆. If it is smaller, search the right half; otherwise, search the left half.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Mathematical index mapping allows us to apply Binary Search directly to a 2D matrix without creating a separate 1D array, achieving 𝐎(𝐥𝐨𝐠(𝐦 × 𝐧)) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #BinarySearch #Matrix #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟐 — 𝐅𝐨𝐨𝐝 𝐒𝐭𝐚𝐦𝐩𝐬 | 𝐈𝐧𝐟𝐨𝐬𝐲𝐬 𝐒𝐚𝐦𝐩𝐥𝐞 𝐐𝐮𝐞𝐬𝐭𝐢𝐨𝐧
+
+This time, I worked on 𝐅𝐨𝐨𝐝 𝐒𝐭𝐚𝐦𝐩𝐬, a problem from the sample question paper shared as part of the 𝐈𝐧𝐟𝐨𝐬𝐲𝐬 𝐎𝐟𝐟-𝐂𝐚𝐦𝐩𝐮𝐬 𝐃𝐫𝐢𝐯𝐞 𝐩𝐫𝐞𝐩𝐚𝐫𝐚𝐭𝐢𝐨𝐧 𝐦𝐚𝐭𝐞𝐫𝐢𝐚𝐥.
+
+Interestingly, it was listed under the 𝐄𝐚𝐬𝐲 𝐥𝐞𝐯𝐞𝐥, among the four difficulty levels in the sample questions. However, the constraints made it quite a challenging problem to optimize!
+
+The objective was to maximize the total taste points within a given meal limit, where the value of each food decreases with every additional purchase.
+
+With the meal limit reaching (10^9), a straightforward simulation wasn't practical.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡𝐞𝐬: 𝐌𝐢𝐧-𝐇𝐞𝐚𝐩 & 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡
+
+🔹 𝐌𝐢𝐧-𝐇𝐞𝐚𝐩: Explored a greedy simulation by repeatedly selecting the food with the highest available taste value and updating its next value. However, processing every meal individually becomes too expensive for the given constraints.
+
+🔹 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐨𝐧 𝐀𝐧𝐬𝐰𝐞𝐫: Searched for a taste-value threshold and counted how many meals could be selected with a value at least that threshold. Using this threshold, I calculated the total taste points efficiently, accounting for any extra selections caused by equal values.
+
+𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐏𝐚𝐭𝐭𝐞𝐫𝐧: I also explored a closely related problem, 𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟔𝟒𝟖 — 𝐒𝐞𝐥𝐥 𝐃𝐢𝐦𝐢𝐧𝐢𝐬𝐡𝐢𝐧𝐠-𝐕𝐚𝐥𝐮𝐞𝐝 𝐂𝐨𝐥𝐨𝐫𝐞𝐝 𝐁𝐚𝐥𝐥𝐬, which follows a similar optimization idea: maximizing total value when the value of each subsequent selection decreases.
+
+The decrement rules are different, but both problems offer a good opportunity to work with greedy selection and Binary Search on Answer.
+
+Honestly, Food Stamps felt much closer to a Hard-level challenge than an Easy one! 😅
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: When the number of operations is extremely large, simulating each selection may not be feasible. Identifying a monotonic condition and searching for the optimal threshold can lead to a much more efficient solution.
+
+#Python #DSA #Infosys #BinarySearchOnAnswer #MinHeap #InterviewPreparation #LeetCode #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟑 — 𝐌𝐞𝐝𝐢𝐚𝐧 𝐨𝐟 𝐓𝐰𝐨 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒)
+
+Finding the median of two sorted arrays without actually merging them presents an interesting challenge. I explored two approaches, starting with a straightforward traversal and then optimizing it using Binary Search.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡𝐞𝐬:
+
+🔹 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝟏: 𝐓𝐰𝐨-𝐏𝐨𝐢𝐧𝐭𝐞𝐫 𝐏𝐚𝐫𝐭𝐢𝐚𝐥 𝐌𝐞𝐫𝐠𝐞
+
+- Use two pointers to traverse both sorted arrays in order.
+- Process only the first ((𝒎 + 𝒏) // 2) + 1 elements needed to reach the middle.
+- Track the previous and current elements to calculate the median without creating a merged array.
+
+🔹 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝟐: 𝐁𝐢𝐧𝐚𝐫𝐲 𝐒𝐞𝐚𝐫𝐜𝐡 𝐨𝐧 𝐏𝐚𝐫𝐭𝐢𝐭𝐢𝐨𝐧𝐬
+
+- Always perform Binary Search on the smaller array.
+- Choose partition positions in both arrays so the left partition contains half of the combined elements.
+- Ensure the elements on the left are no greater than the corresponding elements on the right.
+- Once the correct partition is found, calculate the median using only the boundary values.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: The first approach takes 𝐎(𝐦 + 𝐧) time by traversing up to the middle, while the optimized approach achieves 𝐎(𝐥𝐨𝐠(𝐦𝐢𝐧(𝐦, 𝐧))) by finding the correct partition through Binary Search on the smaller array. Both approaches use 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #TwoPointers #BinarySearch #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟒 — 𝐍𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐈𝐬𝐥𝐚𝐧𝐝𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟎𝟎)
+
+This problem introduced me to 𝐃𝐞𝐩𝐭𝐡-𝐅𝐢𝐫𝐬𝐭 𝐒𝐞𝐚𝐫𝐜𝐡 (𝐃𝐅𝐒) 𝐨𝐧 𝐚 𝟐𝐃 𝐠𝐫𝐢𝐝, using it to identify and count connected components.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐃𝐅𝐒
+
+🔹 𝐓𝐫𝐚𝐯𝐞𝐫𝐬𝐞 𝐭𝐡𝐞 𝐆𝐫𝐢𝐝 — Iterate through every cell using nested loops.
+
+🔹 𝐃𝐞𝐭𝐞𝐜𝐭 𝐚 𝐍𝐞𝐰 𝐈𝐬𝐥𝐚𝐧𝐝 — Whenever an unvisited land cell ("1") is encountered, increment the island count.
+
+🔹 𝐄𝐱𝐩𝐥𝐨𝐫𝐞 𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐞𝐝 𝐋𝐚𝐧𝐝 — Start DFS from that cell and recursively explore all four directions: up, down, left, and right.
+
+🔹 𝐌𝐚𝐫𝐤 𝐕𝐢𝐬𝐢𝐭𝐞𝐝 — Change each visited land cell to "0" to avoid revisiting it, continuing until the entire connected island is explored.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Every DFS traversal completely explores one connected island, allowing us to count connected components by initiating DFS whenever a new land cell is encountered. The solution runs in 𝐎(𝐑 × 𝐂) 𝐭𝐢𝐦𝐞 𝐰𝐢𝐭𝐡 𝐎(𝐑 × 𝐂) 𝐰𝐨𝐫𝐬𝐭-𝐜𝐚𝐬𝐞 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞 due to recursion, while modifying the grid in-place to avoid a separate visited structure.
+
+#Python #DSA #LeetCode #DFS #GraphTraversal #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟓 — 𝐌𝐚𝐱 𝐀𝐫𝐞𝐚 𝐨𝐟 𝐈𝐬𝐥𝐚𝐧𝐝 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟔𝟗𝟓)
+
+Yesterday, I used DFS to count the number of islands in a grid. Today, I explored 𝐁𝐅𝐒 to calculate the area of each island and find the largest one.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐁𝐫𝐞𝐚𝐝𝐭𝐡-𝐅𝐢𝐫𝐬𝐭 𝐒𝐞𝐚𝐫𝐜𝐡 (𝐁𝐅𝐒)
+
+🔹 𝐓𝐫𝐚𝐯𝐞𝐫𝐬𝐞 𝐭𝐡𝐞 𝐆𝐫𝐢𝐝 — Use nested loops to find an unvisited land cell (1).
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐁𝐅𝐒 — Mark the starting cell as water (0), initialize the island area to 1, and add its coordinates to a queue.
+
+🔹 𝐄𝐱𝐩𝐥𝐨𝐫𝐞 𝐍𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬 — Process cells using a 𝒅𝒆𝒒𝒖𝒆 in 𝑭𝑰𝑭𝑶 order and explore all four directions: up, down, left, and right.
+
+🔹 𝐌𝐚𝐫𝐤 & 𝐂𝐨𝐮𝐧𝐭 — Mark each newly discovered land cell as water, increment the current area, and enqueue it.
+
+🔹 𝐓𝐫𝐚𝐜𝐤 𝐭𝐡𝐞 𝐌𝐚𝐱𝐢𝐦𝐮𝐦 — After each BFS traversal finishes, update the maximum island area.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: BFS allows us to explore an entire connected component level by level while keeping track of its size. By marking cells when they're enqueued, we avoid revisiting them and don't need a separate 𝒗𝒊𝒔𝒊𝒕𝒆𝒅 matrix. The solution runs in 𝐎(𝐑 × 𝐂) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝐑 × 𝐂) 𝐰𝐨𝐫𝐬𝐭-𝐜𝐚𝐬𝐞 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #BFS #GraphTraversal #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟔 — 𝐖𝐨𝐫𝐝 𝐒𝐞𝐚𝐫𝐜𝐡 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟕𝟗)
+
+Continuing with grid traversal, today's problem introduced me to 𝐃𝐅𝐒 𝐰𝐢𝐭𝐡 𝐁𝐚𝐜𝐤𝐭𝐫𝐚𝐜𝐤𝐢𝐧𝐠, where finding a word requires exploring different paths while avoiding repeated cells within the same path.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐑𝐞𝐜𝐮𝐫𝐬𝐢𝐯𝐞 𝐃𝐅𝐒 + 𝐁𝐚𝐜𝐤𝐭𝐫𝐚𝐜𝐤𝐢𝐧𝐠
+
+🔹 𝐓𝐫𝐲 𝐄𝐚𝐜𝐡 𝐒𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐏𝐨𝐢𝐧𝐭 — Traverse every cell and consider it as a possible starting point.
+
+🔹 𝐌𝐚𝐭𝐜𝐡 & 𝐌𝐚𝐫𝐤 — If the current cell matches the required character, temporarily mark it as visited.
+
+🔹 𝐄𝐱𝐩𝐥𝐨𝐫𝐞 𝐍𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬 — Recursively explore all four directions: right, left, down, and up, looking for the next character.
+
+🔹 𝐁𝐚𝐜𝐤𝐭𝐫𝐚𝐜𝐤 — After exploring the possible paths, restore the original character so the cell can be considered in other paths.
+
+🔹 𝐂𝐡𝐞𝐜𝐤 𝐟𝐨𝐫 𝐒𝐮𝐜𝐜𝐞𝐬𝐬 — Return 𝑻𝒓𝒖𝒆 when the entire word has been matched.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Backtracking allows us to explore different paths without permanently modifying the grid. A cell cannot be reused within the same path, but restoring it after exploration makes it available for other paths. The solution takes 𝐎(𝐑 × 𝐂 × 𝟑^(𝐋−𝟏)) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝐋) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞 for the recursion stack.
+
+#Python #DSA #LeetCode #DFS #Backtracking #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟕 — 𝐂𝐥𝐨𝐧𝐞 𝐆𝐫𝐚𝐩𝐡 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟑𝟑)
+
+After working with grid traversal and backtracking, this problem takes DFS from a 2D grid to a graph structure.
+
+The task is to create a deep copy of a connected graph while preserving all nodes and their connections — including cycles and shared neighbours.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐃𝐅𝐒 + 𝐇𝐀𝐒𝐇𝐌𝐀𝐏
+
+🔹 𝐄𝐝𝐠𝐞 𝐜𝐚𝐬𝐞: If the input node is 𝑵𝒐𝒏𝒆, return the 𝑵𝒐𝒅𝒆 itself.
+
+🔹 𝐓𝐫𝐚𝐜𝐤 𝐜𝐥𝐨𝐧𝐞𝐝 𝐧𝐨𝐝𝐞𝐬: Maintain a hashmap mapping original nodes to their clones.
+
+🔹 𝐂𝐡𝐞𝐜𝐤 𝐛𝐞𝐟𝐨𝐫𝐞 𝐜𝐥𝐨𝐧𝐢𝐧𝐠: If a node already exists in the hashmap, return its clone.
+
+🔹 𝐂𝐫𝐞𝐚𝐭𝐞 𝐚𝐧𝐝 𝐬𝐭𝐨𝐫𝐞: Otherwise, create a node with the same value and store it in the hashmap 𝐛𝐞𝐟𝐨𝐫𝐞 exploring its neighbours.
+
+🔹 𝐂𝐥𝐨𝐧𝐞 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬: Recursively clone each neighbour and append it to the new node's adjacency list.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Storing each clone before exploring its neighbours prevents infinite recursion in cyclic graphs and ensures each node is cloned only once while preserving connections. 𝐓𝐢𝐦𝐞: 𝐎(𝐕 + 𝐄), 𝐀𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐒𝐩𝐚𝐜𝐞: 𝐎(𝐕).
+
+#Python #DSA #LeetCode #DFS #GraphTraversal #HashMap #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟖 — 𝐏𝐚𝐜𝐢𝐟𝐢𝐜 𝐀𝐭𝐥𝐚𝐧𝐭𝐢𝐜 𝐖𝐚𝐭𝐞𝐫 𝐅𝐥𝐨𝐰 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒𝟏𝟕)
+
+This problem was a great exercise in 𝐠𝐫𝐚𝐩𝐡 𝐭𝐫𝐚𝐯𝐞𝐫𝐬𝐚𝐥 𝐚𝐧𝐝 𝐫𝐞𝐯𝐞𝐫𝐬𝐞 𝐫𝐞𝐚𝐜𝐡𝐚𝐛𝐢𝐥𝐢𝐭𝐲. Instead of checking where water can flow from every cell, I reversed the traversal by starting from the ocean boundaries.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐃𝐅𝐒 + 𝐒𝐄𝐓𝐒
+
+🔹 𝐒𝐭𝐚𝐫𝐭 𝐃𝐅𝐒 𝐟𝐫𝐨𝐦 𝐨𝐜𝐞𝐚𝐧 𝐛𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬: Explore the top and left edges for the Pacific, and the bottom and right edges for the Atlantic.
+
+🔹 𝐑𝐞𝐯𝐞𝐫𝐬𝐞 𝐭𝐡𝐞 𝐟𝐥𝐨𝐰: Move to a neighbouring cell only when its height is greater than or equal to the current cell's height.
+
+🔹 𝐅𝐢𝐧𝐝 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐬𝐞𝐜𝐭𝐢𝐨𝐧: Store reachable cells in separate sets and take their intersection to find cells that can reach both oceans.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Reversing the traversal allows us to move uphill or across equal-height paths from the ocean boundaries, discovering all cells that can reach each ocean. Each cell is visited at most once per ocean, giving 𝐎(𝐑 × 𝐂) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝐑 × 𝐂) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞 for the visited sets and recursion stack.
+
+#Python #DSA #LeetCode #DFS #GraphTraversal #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟐𝟗 — 𝐓𝐰𝐨 𝐒𝐮𝐦 𝐈𝐈 - 𝐈𝐧𝐩𝐮𝐭 𝐀𝐫𝐫𝐚𝐲 𝐈𝐬 𝐒𝐨𝐫𝐭𝐞𝐝 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟔𝟕)
+
+Building on the classic 𝐓𝐰𝐨 𝐒𝐮𝐦 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏) problem, this variation provides a sorted array and requires a solution using O(1) auxiliary space.
+
+Instead of using a hashmap to find the complement, we can take advantage of the sorted order with two pointers moving inward from opposite ends.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬: Start one pointer at the beginning and the other at the end of the sorted array.
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐭𝐡𝐞 𝐩𝐚𝐢𝐫 𝐬𝐮𝐦: If the sum equals the target, return the two positions using 1-based indexing.
+
+🔹 𝐀𝐝𝐣𝐮𝐬𝐭 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬: If the sum is smaller than the target, move the left pointer forward. If it's larger, move the right pointer backward.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: The sorted order tells us which pointer to move, allowing us to eliminate impossible pairs efficiently. This achieves 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, compared with the hashmap-based O(n) time and O(n) space approach for the classic Two Sum problem.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟎 — 𝐁𝐨𝐚𝐭𝐬 𝐭𝐨 𝐒𝐚𝐯𝐞 𝐏𝐞𝐨𝐩𝐥𝐞 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟖𝟖𝟏)
+
+Continuing the Two Pointers series, this problem combines sorting and a greedy strategy to minimize the number of boats needed, with each boat carrying at most two people within a given weight limit.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐒𝐎𝐑𝐓𝐈𝐍𝐆 + 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 𝐒𝐨𝐫𝐭 𝐛𝐲 𝐰𝐞𝐢𝐠𝐡𝐭: Sort the array in ascending order so the lightest and heaviest remaining people are at opposite ends.
+
+🔹 𝐏𝐚𝐢𝐫 𝐠𝐫𝐞𝐞𝐝𝐢𝐥𝐲: Always assign the heaviest remaining person to a boat. If the lightest person can share it without exceeding the limit, move both pointers inward; otherwise, move only the right pointer.
+
+🔹 𝐂𝐨𝐮𝐧𝐭 𝐭𝐡𝐞 𝐛𝐨𝐚𝐭𝐬: Increment the boat count on each iteration until all people are assigned (𝒍𝒆𝒇𝒕 > 𝒓𝒊𝒈𝒉𝒕).
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: If the heaviest person cannot pair with the lightest, they cannot pair with anyone else and must go alone. Otherwise, pairing them with the lightest leaves heavier candidates available for future pairings. This greedy strategy achieves 𝐎(𝐧 𝐥𝐨𝐠 𝐧) 𝐭𝐢𝐦𝐞 (sorting dominates) and 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞 with in-place sorting.
+
+Initially, I thought of approaching this problem with Dynamic Programming 😅. But recognizing when a greedy strategy is sufficient wasn't easy. Sometimes, the real challenge isn't implementing the solution but figuring out whether to go with Greedy or DP in the first place. Definitely something I need to get better at!
+
+#Python #DSA #LeetCode #TwoPointers #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟏 — 𝐂𝐨𝐧𝐭𝐚𝐢𝐧𝐞𝐫 𝐖𝐢𝐭𝐡 𝐌𝐨𝐬𝐭 𝐖𝐚𝐭𝐞𝐫 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟏)
+
+Given a set of vertical lines, the goal is to find two that form a container capable of holding the maximum amount of water.
+
+A brute-force approach checks every possible pair in O(n²) time. But can we eliminate pairs that cannot lead to a better answer without missing the optimal one?
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬 — Start with pointers at both ends of the array to get the maximum possible width.
+
+🔹 𝐂𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐞 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 — Multiply the width by the shorter line's height and update the maximum area.
+
+🔹 𝐌𝐨𝐯𝐞 𝐭𝐡𝐞 𝐬𝐡𝐨𝐫𝐭𝐞𝐫 𝐥𝐢𝐧𝐞 — Move its pointer inward, since moving the taller line only reduces the width while the shorter line still limits the height.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: The shorter line limits the water level. Moving it gives us a chance to find a taller boundary that compensates for the reduced width, while safely eliminating pairs that cannot improve the current area.
+The solution achieves 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #TwoPointers #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
