@@ -1,9 +1,9 @@
 # 01 — Master Learning & Category Tracker
-**Reconciled Date:** November 27, 2026 | **Total LeetCode Solved:** `147` (`78` Recent + `69` Historical)
+**Reconciled Date:** December 1, 2026 | **Total LeetCode Solved:** `150` (`82` Recent + `68` Historical)
 
 ---
 
-## 1. Pattern-by-Pattern LeetCode Inventory (117 DSA + 30 SQL)
+## 1. Pattern-by-Pattern LeetCode Inventory (120 DSA + 30 SQL)
 
 ### A. Grid & Graph Traversal (5 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
@@ -17,33 +17,33 @@
 ### B. Two Pointers & Array In-Place Manipulation (22 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
-| 167 | Two Sum II - Input Array Is Sorted | Med | Historical (Refreshed) | Converging Sorted Pair Sum | Published (#29) |
-| 881 | Boats to Save People | Med | Recent (Nov 26) | Sort + Converging Greedy Pairing | **Draft Ready (#30)** |
-| 11 | Container With Most Water | Med | Recent | Converging Greedy Width/Height | **Draft Ready (#31)** |
-| 42 | Trapping Rain Water | Hard | Recent | Converging Prefix/Suffix Max | **Next in Batch (#32 Candidate)** |
-| 15 | 3Sum | Med | Recent | Sort + Converging Triplet Sum | Published (#11) / Batch Review |
-| 125 | Valid Palindrome | Easy | Recent | Converging String Palindrome | **Batch Candidate (#33)** |
+| 167 | Two Sum II - Input Array Is Sorted | Med | Recent (Refreshed) | Converging Sorted Pair Sum | Published (#29) |
+| 881 | Boats to Save People | Med | Recent (Nov 26) | Sort + Converging Greedy Pairing | Published (#30) |
+| 11 | Container With Most Water | Med | Recent | Converging Greedy Width/Height | Published (#31) |
+| 42 | Trapping Rain Water | Hard | Recent | Converging Left/Right Max Boundaries | **Draft Ready (#32 — Today)** |
+| 15 | 3Sum | Med | Recent | Sort + Converging Triplet Sum | **Next in Batch (#33 Candidate)** |
+| 125 | Valid Palindrome | Easy | Recent | Converging String Palindrome | **Batch Candidate (#34)** |
+| 977 | Squares of a Sorted Array | Easy | Historical (Relearn) | Converging Absolute Merge | **Batch Candidate (#34)** |
 | 344 | Reverse String | Easy | Historical (Relearn) | Converging In-Place Reversal | Warm-up / Combine |
-| 977 | Squares of a Sorted Array | Easy | Historical (Relearn) | Converging Absolute Merge | **Batch Candidate** |
-| 26 | Remove Duplicates from Sorted Array | Easy | Recent | Read/Write In-Place Deduplication | **Batch Candidate** |
-| 283 | Move Zeroes | Easy | Recent | Read/Write Zero Partition | **Batch Candidate** |
-| 3936 | Minimum Swaps to Move Zeros to End | Easy | Recent | Adjacent Swaps / Zero Partition | **Batch Candidate** |
-| 88 | Merge Sorted Array | Easy | Recent | Reverse Three-Pointer Merge | **Batch Candidate** |
-| 189 | Rotate Array | Med | Historical (Relearn) | Three-Step Reversal | Relearn & Post Candidate |
-| 31 | Next Permutation | Med | Recent | Pivot + Suffix Reversal | Post Candidate |
+| 26 | Remove Duplicates from Sorted Array | Easy | Recent | Read/Write In-Place Deduplication | Published (#7) |
+| 283 | Move Zeroes | Easy | Recent | Read/Write Zero Partition | **Batch Candidate (#35)** |
+| 3936 | Minimum Swaps to Move Zeros to End | Easy | Recent | Adjacent Swaps / Zero Partition | **Batch Candidate (#35)** |
+| 88 | Merge Sorted Array | Easy | Recent | Reverse Three-Pointer Merge | Published (#8) |
+| 189 | Rotate Array | Med | Historical (Relearn) | Three-Step Reversal | **Batch Candidate (#36)** |
+| 31 | Next Permutation | Med | Recent | Pivot + Suffix Reversal | **Batch Candidate (#36)** |
 | 2149 | Rearrange Array Elements by Sign | Med | Recent | Sign-Parity Index Placement | Post Candidate |
 | 151 | Reverse Words in a String | Med | Recent | String Tokenization & Reversal | Post Candidate |
 | 557 | Reverse Words in a String III | Easy | Recent | In-Place Word Reversal | Warm-up |
-| 121 | Best Time to Buy and Sell Stock | Easy | Recent | One-Pass Running Minimum | Post Candidate |
-| 53 | Maximum Subarray | Med | Recent | Kadane's Algorithm | Post Candidate |
-| 238 | Product of Array Except Self | Med | Recent | Prefix & Suffix Product Pass | Published (#7) |
-| 1299 | Replace Elements with Greatest Element on Right Side | Easy | Recent | Right-to-Left Running Max | Basic Warm-up (Skip) |
+| 121 | Best Time to Buy and Sell Stock | Easy | Recent | One-Pass Running Minimum | Published (#10) |
+| 53 | Maximum Subarray | Med | Recent | Kadane's Algorithm | Published (#9) |
+| 238 | Product of Array Except Self | Med | Recent | Prefix & Suffix Product Pass | Published (#12) |
+| 1299 | Replace Elements with Greatest Element on Right Side | Easy | Recent | Right-to-Left Running Max | Published (#11) |
 | 485 | Max Consecutive Ones | Easy | Recent | Linear Streak Counter | Basic Warm-up (Skip) |
 
 ### C. Binary Search & Binary Search on Answer (11 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
-| 704 | Binary Search | Easy | Recent | Classic Binary Search | Published (#16) |
+| 704 | Binary Search | Easy | Recent | Classic Binary Search | Post Candidate |
 | 35 | Search Insert Position | Easy | Recent | Lower Bound Binary Search | Published (#16) |
 | 33 | Search in Rotated Sorted Array | Med | Historical (Refreshed) | Rotated Array Search | Published (#17) |
 | 153 | Find Minimum in Rotated Sorted Array | Med | Recent | Rotated Array Minimum | Published (#18) |
@@ -58,9 +58,9 @@
 ### D. Sliding Window & Prefix Sum (4 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
-| 3 | Longest Substring Without Repeating Characters | Med | Recent | Variable Window + Last-Seen Map | Published (#13) |
-| 424 | Longest Repeating Character Replacement | Med | Historical (Relearn) | Variable Window + Max Freq | **Relearn & Post Candidate** |
-| 992 | Subarrays with K Different Integers | Hard | Recent | AtMost(K) - AtMost(K-1) | Published (#14) |
+| 3 | Longest Substring Without Repeating Characters | Med | Recent | Variable Window + Last-Seen Map | **Batch 2 Candidate** |
+| 424 | Longest Repeating Character Replacement | Med | Historical (Relearn) | Variable Window + Max Freq | **Batch 2 Candidate (Relearn)** |
+| 992 | Subarrays with K Different Integers | Hard | Recent | AtMost(K) - AtMost(K-1) | **Batch 2 Candidate** |
 | 560 | Subarray Sum Equals K | Med | Recent | Running Prefix Sum + HashMap | Published (#15) |
 
 ### E. Hashing, Frequency & Majority Vote (8 Problems)
@@ -68,12 +68,12 @@
 |---:|---|---|---|---|---|
 | 1 | Two Sum | Easy | Historical (Relearn) | Complement HashMap | Foundation |
 | 217 | Contains Duplicate | Easy | Historical (Relearn) | Seen Set Check | Basic Warm-up (Skip) |
-| 242 | Valid Anagram | Easy | Recent | Character Frequency Count | Basic Warm-up (Skip) |
-| 49 | Group Anagrams | Med | Recent | Canonical Signature Grouping | Published (#9) |
-| 128 | Longest Consecutive Sequence | Med | Recent | Sequence Start Set Expansion | Published (#8) |
-| 347 | Top K Frequent Elements | Med | Recent | Frequency Map + Top-K | Published (#10) |
-| 3692 | Majority Frequency Characters | Easy | Recent | Frequency-Bucket Grouping | Post Candidate |
-| 169 | Majority Element | Easy | Historical (Relearn) | Boyer-Moore Majority Vote | Relearn & Post Candidate |
+| 242 | Valid Anagram | Easy | Recent | Character Frequency Count | Published (#13) |
+| 49 | Group Anagrams | Med | Recent | Canonical Signature Grouping | Published (#14) |
+| 128 | Longest Consecutive Sequence | Med | Recent | Sequence Start Set Expansion | **Batch 3 Candidate** |
+| 347 | Top K Frequent Elements | Med | Recent | Frequency Map + Top-K | **Batch 3 Candidate** |
+| 3692 | Majority Frequency Characters | Easy | Recent | Frequency-Bucket Grouping | **Batch 3 Candidate** |
+| 169 | Majority Element | Easy | Historical (Relearn) | Boyer-Moore Majority Vote | **Batch 3 Candidate (Relearn)** |
 
 ### F. Linked Lists & LRU Design (8 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
@@ -114,13 +114,15 @@
 | 47 | Permutations II | Med | Recent | Unique Permutations DFS | Post Candidate |
 | 51 | N-Queens | Hard | Recent | Constraint Pruning Backtracking | Post Candidate |
 
-### J. Dynamic Programming & Game Theory (9 Problems)
+### J. Dynamic Programming & Game Theory (11 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
 | 509 | Fibonacci Number | Easy | Recent | 1D Base Recurrence | Warm-up |
 | 70 | Climbing Stairs | Easy | Recent | 1D Staircase DP | Post Candidate |
 | 198 | House Robber | Med | Recent | 1D Take/Skip DP | Post Candidate |
 | 139 | Word Break | Med | Recent | 1D Prefix Segmentation DP | Post Candidate |
+| 416 | Partition Equal Subset Sum | Med | Recent (Added Dec 01) | 0/1 Knapsack Boolean Subset Sum | **Post Candidate (0/1 Knapsack Batch)** |
+| 494 | Target Sum | Med | Recent (Added Dec 01) | 0/1 Knapsack Subset Sum Count | **Post Candidate (0/1 Knapsack Batch)** |
 | 322 | Coin Change | Med | Historical (Relearn) | Unbounded Knapsack Min Coins | Relearn & Post Candidate |
 | 300 | Longest Increasing Subsequence | Med | Historical (Relearn) | Subsequence DP / Patience Sort | Relearn & Post Candidate |
 | 152 | Maximum Product Subarray | Med | Historical (Relearn) | Min/Max State Tracking DP | Relearn & Post Candidate |
@@ -131,22 +133,22 @@
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
 | 56 | Merge Intervals | Med | Recent | Start-Sorted Interval Merge | Published (#2) |
-| 57 | Insert Interval | Med | Recent | Three-Phase Interval Insert | Published (#6) |
+| 57 | Insert Interval | Med | Recent | Three-Phase Interval Insert | Published (#5) |
 | 435 | Non-overlapping Intervals | Med | Recent | End-Sorted Greedy Removal | Published (#4) |
-| 452 | Minimum Number of Arrows to Burst Balloons | Med | Recent | End-Sorted Arrow Intersection | Published (#5) |
+| 452 | Minimum Number of Arrows to Burst Balloons | Med | Recent | End-Sorted Arrow Intersection | Published (#6) |
+| 1833 | Maximum Ice Cream Bars | Med | Recent | Sort/Counting Budget Greedy | Published (#3 + `maxsubspass.py`) |
 | 455 | Assign Cookies | Easy | Recent | Two-Pointer Greedy Matching | Post Candidate |
 | 860 | Lemonade Change | Easy | Recent | Denomination Greedy Simulation | Post Candidate |
-| 1833 | Maximum Ice Cream Bars | Med | Recent | Sort/Counting Budget Greedy | Post Candidate |
 | 2144 | Minimum Cost of Buying Candies With Discount | Easy | Recent | Reverse Sort Modulo-3 Greedy | Post Candidate |
 | 2244 | Minimum Rounds to Complete All Tasks | Med | Recent | Frequency Modulo-3 Greedy | Post Candidate |
 | 55 | Jump Game | Med | Historical (Relearn) | Farthest Reachable Greedy | Relearn & Post Candidate |
 
-### L. Heaps, Sorting, Matrix, Simulation, Strings, Bit Manipulation & Math (26 Problems)
-* **Heaps & Sorting:** `295` Find Median from Data Stream (Hard, Historical), `912` Sort an Array (Med, Recent).
+### L. Heaps, Sorting, Matrix, Simulation, Strings, Bit Manipulation & Math (27 Problems)
+* **Heaps & Sorting:** `215` Kth Largest Element in an Array (Med, Recent — **Added Dec 01**), `295` Find Median from Data Stream (Hard, Historical), `912` Sort an Array (Med, Recent).
 * **Matrix & Simulation:** `54` Spiral Matrix (Med, Historical), `48` Rotate Image (Med, Historical), `1823` Find the Winner of the Circular Game (Med, Recent), `3847` Find the Score Difference in a Game (Med, Recent).
-* **Bit Manipulation:** `338` Counting Bits (Easy, Recent), `190` Reverse Bits (Easy, Historical), `191` Number of 1 Bits (Easy, Historical — Basic), `136` Single Number (Easy, Historical — Basic).
+* **Bit Manipulation & XOR:** `338` Counting Bits (Easy, Recent), `268` Missing Number (Easy, **Recent — Refreshed**), `190` Reverse Bits (Easy, Historical), `191` Number of 1 Bits (Easy, Historical — Basic), `136` Single Number (Easy, Historical — Basic).
 * **Strings & Palindromes:** `5` Longest Palindromic Substring (Med, Historical), `647` Palindromic Substrings (Med, Historical), `415` Add Strings (Easy, Recent), `14` Longest Common Prefix (Easy, Historical — Basic), `58` Length of Last Word (Easy, Recent — Basic), `13` Roman to Integer (Easy, Historical — Basic).
-* **Math & Number Theory:** `204` Count Primes (Med, Historical), `268` Missing Number (Easy, Historical), `7` Reverse Integer (Med, Historical), `1404` Steps to Reduce Binary Number to One (Med, Historical), `9` Palindrome Number (Easy, Historical — Basic), `66` Plus One (Easy, Recent — Basic), `258` Add Digits (Easy, Historical — Basic), `1342` Steps to Reduce Number to Zero (Easy, Historical — Basic), `2235` Add Two Integers (Easy, Recent — Basic).
+* **Math & Number Theory:** `204` Count Primes (Med, Historical), `7` Reverse Integer (Med, Historical), `1404` Steps to Reduce Binary Number to One (Med, Historical), `9` Palindrome Number (Easy, Historical — Basic), `66` Plus One (Easy, Recent — Basic), `258` Add Digits (Easy, Historical — Basic), `1342` Steps to Reduce Number to Zero (Easy, Historical — Basic), `2235` Add Two Integers (Easy, Recent — Basic).
 
 ### M. SQL Track (30 Historical Problems — Separate from DSA Posts)
 `1757`, `584`, `595`, `1148`, `1683`, `1378`, `1068`, `1581`, `197`, `1661`, `577`, `1280`, `570`, `1934`, `620`, `1251`, `1075`, `1633`, `1211`, `1193`, `1174`, `550`, `2356`, `1141`, `1070`, `596`, `1729`, `619`, `1045`, `1731`.
@@ -154,16 +156,14 @@
 ---
 
 ## 2. GitHub Local Coding & Assessment Exercises (`Termux_Android`)
-*Note: Original prompts exist for `infosys_medium.py` and `infosys_hard.py`. For others without saved statements, equivalent LeetCode-style problem statements will be framed from your solutions on the day their pattern batch arrives.*
-
 | Source File | Pattern Family | Status & Plan |
 |---|---|---|
-| `Python/maxsubspass.py` | Greedy / Sorting | Published in DSA #3 |
-| `Python/icsl_1.py` | Binary Search on Answer | Published in DSA #20 |
-| `Python/infosys_easy.py` | Binary Search / Heap | Published in DSA #22 |
-| `Python/infosys_medium.py` | Subarray Optimization + Two Heaps | **Post Candidate** — Original prompt available; schedule in Heaps/DP batch |
+| `Python/maxsubspass.py` | Greedy / Sorting | Published in DSA #3 (with LC 1833) |
+| `Python/icsl_1.py` | Binary Search on Answer | Published in DSA #20 (with LC 2187) |
+| `Python/infosys_easy.py` | Binary Search / Heap | Published in DSA #22 (with LC 1648) |
+| `Python/infosys_medium.py` | Subarray Optimization + Two Heaps | **Post Candidate** — Original prompt available; schedule in Heaps batch (with LC 215 & LC 295) |
 | `Python/infosys_hard.py` | Sorting + Parity Grouping + Min Adjacent Diff | **Post Candidate** — Original prompt available; schedule in Sorting/Greedy batch |
-| `Python/tcs2.py` | HashMap + Sliding Time Window | **Post Candidate** — Frame problem statement during Hashing/Sliding Window batch |
+| `Python/tcs2.py` | HashMap + Sliding Time Window | **Post Candidate** — Frame problem statement during Sliding Window batch |
 | `Python/tcs12.py` | Adjacent Swaps / Inversion Count | **Post Candidate** — Frame problem statement during Sorting/Two Pointers batch |
 | `Python/tcs1.py` & `tcs11.py` | Basic Lookup / Conditional Slabs | **Skip Standalone Post** (Basic warm-up) |
 
@@ -172,7 +172,7 @@
 ## 3. Projects & Builder's Log Inventory
 | Project / Repo | Stack / Focus | Builder's Log Status |
 |---|---|---|
-| **TerMind-CLI** | Hybrid NLP-to-Bash CLI (PyTorch, Transformers, FAISS) | **#1 Published** |
+| **TerMind-CLI** | Hybrid NLP-to-Bash CLI (PyTorch, Transformers, FAISS) | **#1 Published** (`build1` + `TerMind_Showcase_Video.mp4`) |
 | **Linux Migration Journey** | Windows -> Fedora -> Arch Linux + Hyprland | **#2 Next Planned** |
 | **ArcHypr-w-Configs** | Custom Arch + Hyprland Dotfiles & Rice | #3 Planned |
 | **Termux Portable Dev Setup** | Android CLI Workflow (`yt-dlp`, `FFmpeg`, Python, Git) | #4 Planned |

@@ -662,3 +662,20 @@ A brute-force approach checks every possible pair in O(n²) time. But can we eli
 The solution achieves 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
 
 #Python #DSA #LeetCode #TwoPointers #GreedyAlgorithms #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟐 — 𝐓𝐫𝐚𝐩𝐩𝐢𝐧𝐠 𝐑𝐚𝐢𝐧 𝐖𝐚𝐭𝐞𝐫 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒𝟐)
+
+Imagine a row of buildings of different heights. After heavy rainfall, water gets trapped in the gaps between them. The challenge is to calculate how much water remains trapped across the entire row.
+
+We can solve this using prefix and suffix maximum arrays in O(n) time, but that requires O(n) extra space. Can we achieve the same result with just a few variables?
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒 + 𝐑𝐔𝐍𝐍𝐈𝐍𝐆 𝐌𝐀𝐗𝐈𝐌𝐀
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬 & 𝐦𝐚𝐱𝐢𝐦𝐮𝐦𝐬: Place pointers at both ends and initialize 𝒍𝑴𝒂𝒙 and 𝒓𝑴𝒂𝒙 with the heights of the two boundary buildings.
+
+🔹 𝐏𝐫𝐨𝐜𝐞𝐬𝐬 𝐭𝐡𝐞 𝐬𝐦𝐚𝐥𝐥𝐞𝐫 𝐦𝐚𝐱𝐢𝐦𝐮𝐦: If 𝒍𝑴𝒂𝒙 <= 𝒓𝑴𝒂𝒙, move left inward, update 𝒍𝑴𝒂𝒙, and add 𝒍𝑴𝒂𝒙 - 𝒉𝒆𝒊𝒈𝒉𝒕[𝒍𝒆𝒇𝒕] to the trapped water. Otherwise, do the same from the right using 𝒓𝑴𝒂𝒙.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: The water level at any position is limited by the shorter of its tallest boundaries. By processing the side with the smaller running maximum, we already know the opposite side provides a boundary at least as tall. This lets us calculate trapped water without storing prefix or suffix arrays, achieving 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
