@@ -1,37 +1,37 @@
 # 02 — DSA Post & Builder's Log
-**Last Updated:** December 1, 2026 | **Published Count:** `31` DSA Posts (Drive-Verified) + `1` Builder's Log
+**Last Updated:** December 2, 2026 | **Published Count:** `32` DSA Posts + `1` Builder's Log
 
 ---
 
-## 1. Ready-to-Publish Draft: DSA Journey #32 (Today)
+## 1. Ready-to-Publish Draft: DSA Journey #33 (Today)
 
 ```text
-𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟐 — 𝐓𝐫𝐚𝐩𝐩𝐢𝐧𝐠 𝐑𝐚𝐢𝐧 𝐖𝐚𝐭𝐞𝐫 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟒𝟐)
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟑 — 𝟑𝐒𝐮𝐦 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟓)
 
-Closing out our converging Two Pointers progression with a classic Hard problem.
+Continuing our Two Pointers series, 3Sum extends Two Sum II from finding a single pair to finding all unique triplets in an unsorted array that sum to zero.
 
-After solving Two Sum II, Boats to Save People, and Container With Most Water, Trapping Rain Water asks how much water can be held between elevation bars after raining. While prefix and suffix max arrays solve this in O(n) extra space, two converging pointers achieve the exact same result in O(1) auxiliary space.
+Instead of relying on nested hash sets that introduce extra memory and duplicate-filtering overhead, sorting first unlocks both early pruning and O(1) auxiliary-space duplicate skipping.
 
-𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒 + 𝐑𝐔𝐍𝐍𝐈𝐍𝐆 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐒𝐎𝐑𝐓𝐈𝐍𝐆 + 𝐅𝐈𝐗𝐄𝐃 𝐀𝐍𝐂𝐇𝐎𝐑 + 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
 
-🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬 & 𝐦𝐚𝐱 𝐛𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬: Place left and right pointers at the two ends of the elevation map, tracking the tallest bar seen so far from each side (`lMax` and `rMax`).
+🔹 𝐒𝐨𝐫𝐭 & 𝐚𝐧𝐜𝐡𝐨𝐫 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐞𝐥𝐞𝐦𝐞𝐧𝐭: Sort the array in ascending order and iterate through each index `i` as the fixed first element of a candidate triplet. If `nums[i] > 0`, break immediately since no three positive numbers can sum to zero.
 
-🔹 𝐏𝐫𝐨𝐜𝐞𝐬𝐬 𝐭𝐡𝐞 𝐬𝐦𝐚𝐥𝐥𝐞𝐫 𝐛𝐨𝐮𝐧𝐝𝐚𝐫𝐲 𝐟𝐢𝐫𝐬𝐭: Whenever `lMax <= rMax`, move `left` inward, update `lMax`, and add `lMax - height[left]` to the trapped water. Otherwise, move `right` inward, update `rMax`, and add `rMax - height[right]`.
+🔹 𝐂𝐨𝐧𝐯𝐞𝐫𝐠𝐞 𝐭𝐰𝐨 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐫𝐞𝐦𝐚𝐢𝐧𝐢𝐧𝐠 𝐩𝐚𝐢𝐫: Set `left = i + 1` and `right = n - 1`, adjusting pointers inward based on whether `nums[i] + nums[left] + nums[right]` is less than, greater than, or equal to zero.
 
-🔹 𝐀𝐜𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐞 𝐮𝐧𝐭𝐢𝐥 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬 𝐦𝐞𝐞𝐭: Repeat until `left == right` so every bar's trapped water is computed in a single pass.
+🔹 𝐒𝐤𝐢𝐩 𝐝𝐮𝐩𝐥𝐢𝐜𝐚𝐭𝐞𝐬 𝐢𝐧-𝐩𝐥𝐚𝐜𝐞: Skip repeated values for the anchor `i` as well as for `left` and `right` after recording a valid triplet so every triplet in the output is strictly unique.
 
-𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: Water trapped above any bar is bounded by `min(max_left, max_right) - height[i]`. Because we always advance the side with the smaller running maximum (`lMax <= rMax`), we already guarantee a taller wall exists on the opposite side—meaning `lMax` alone strictly determines the water level at `left` without needing to precompute full suffix arrays.
+𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: Sorting transforms a 3-variable search into a linear sweep of 2-pointer subproblems. Once the array is ordered, identical elements sit side-by-side—allowing us to eliminate duplicate triplets with simple pointer advances rather than extra set lookups.
 
 𝐂𝐨𝐦𝐩𝐥𝐞𝐱𝐢𝐭𝐲 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬:
-• Time Complexity: O(n) — each bar is processed once as the two pointers converge.
-• Auxiliary Space: O(1) — only two pointers and two running-maximum variables are maintained.
+• Time Complexity: O(n²) — O(n log n) sorting followed by an O(n) anchor loop paired with an O(n) converging scan.
+• Auxiliary Space: O(1) — excluding the output list and in-place sorting overhead.
 
-#Python #DSA #LeetCode #TwoPointers #HardProblem #ProblemSolving #Coding #LearningInPublic
+#Python #DSA #LeetCode #TwoPointers #Arrays #ProblemSolving #Coding #LearningInPublic
 ```
 
 ---
 
-## 2. Drive-Verified DSA Journey Publication Ledger (`#1` to `#32`)
+## 2. Drive-Verified DSA Journey Publication Ledger (`#1` to `#33`)
 
 | Post # | Date | Problem / Exercise | Drive Media | Pattern Batch | Status |
 |---:|---|---|---|---|---|
@@ -66,7 +66,8 @@ After solving Two Sum II, Boats to Save People, and Container With Most Water, T
 | 29 | Nov 26 | LC 167 — Two Sum II *(Historical Refreshed)* | `dsa29` | Two Pointers | Published |
 | 30 | Nov 27 | LC 881 — Boats to Save People | `dsa30` | Two Pointers | Published |
 | 31 | Nov 30 | LC 11 — Container With Most Water | `dsa31` | Two Pointers | Published |
-| **32** | **Dec 01** | **LC 42 — Trapping Rain Water** | **Pending** | **Two Pointers (Hard Capstone)** | **Accepted & Draft Ready (Today)** |
+| 32 | Dec 02 | LC 42 — Trapping Rain Water | `dsa32` (Upload to Drive) | Two Pointers (Hard Capstone) | **Published** |
+| **33** | **Dec 02** | **LC 15 — 3Sum** | **Pending** | **Two Pointers** | **Accepted & Draft Ready (Today)** |
 
 ---
 

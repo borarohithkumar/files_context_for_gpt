@@ -1,12 +1,12 @@
 # 03 — Pattern Batch Roadmap (Non-Random Execution Plan)
-**Active Batch:** Batch 1 — Two Pointers (`#29 LC 167` -> `#30 LC 881` -> `#31 LC 11` -> `#32 LC 42` -> `#33 LC 15`...)
+**Active Batch:** Batch 1 — Two Pointers (`#29 LC 167` -> `#30 LC 881` -> `#31 LC 11` -> `#32 LC 42` -> `#33 LC 15` -> `#34 LC 125 & LC 977`...)
 
 ---
 
 ## How Batching Works
 We complete and publish **one cohesive algorithmic pattern at a time** before switching topics. Each batch mixes:
-1. Strong problems from your **Recent 82** list,
-2. High-value problems from your **Historical 68** list (refreshed for fluency), and
+1. Strong problems from your **Recent 83** list,
+2. High-value problems from your **Historical 67** list (refreshed for fluency), and
 3. Matching **Local Termux/Interview exercises** (with framed or original statements).
 
 ---
@@ -17,20 +17,20 @@ We complete and publish **one cohesive algorithmic pattern at a time** before sw
 * **#29 — LC 167:** Two Sum II *(Converging pointers on sorted array)* — **Published**
 * **#30 — LC 881:** Boats to Save People *(Sort + converging greedy pairing)* — **Published**
 * **#31 — LC 11:** Container With Most Water *(Converging greedy area)* — **Published**
-* **#32 — LC 42:** Trapping Rain Water *(Converging left/right max boundaries — Hard capstone)* — **Draft Ready (Today)**
-* **#33 — LC 15:** 3Sum *(Sort + fixed anchor + converging two pointers — verified unpublished!)* — **Next Up**
-* **#34 — LC 125 & LC 977:** Valid Palindrome & Squares of a Sorted Array *(Converging string/merge pointers)*
+* **#32 — LC 42:** Trapping Rain Water *(Converging left/right max boundaries — Hard capstone)* — **Published**
+* **#33 — LC 15:** 3Sum *(Sort + fixed anchor + converging two pointers)* — **Draft Ready (Today)**
+* **#34 — LC 125 & LC 977:** Valid Palindrome & Squares of a Sorted Array *(Converging string/merge pointers)* — **Next Up**
 * **#35 — LC 283 & LC 3936:** Move Zeroes & Minimum Swaps to Move Zeros to End *(Same-direction partition pointers)*
 * **#36 — LC 189 & LC 31:** Rotate Array *(Historical refresh)* & Next Permutation *(In-place reversal two pointers)*
 
 ### Batch 2: Sliding Window & Substring/Subarray Patterns
-* **#37 — LC 3:** Longest Substring Without Repeating Characters *(Variable window + last-seen map — verified unpublished!)*
+* **#37 — LC 3:** Longest Substring Without Repeating Characters *(Variable window + last-seen map)*
 * **#38 — LC 424:** Longest Repeating Character Replacement *(Historical refresh — variable window + max freq)*
-* **#39 — LC 992:** Subarrays with K Different Integers *(Hard `AtMost(K) - AtMost(K-1)` — verified unpublished!)*
+* **#39 — LC 992:** Subarrays with K Different Integers *(Hard `AtMost(K) - AtMost(K-1)`)*
 * **#40 — Termux `tcs2.py`:** Repeated Transaction Detection in Time Window *(Framed from local solution)*
 
 ### Batch 3: Hashing, Frequency & Majority Vote
-* **#41 — LC 128:** Longest Consecutive Sequence *(O(n) sequence start set expansion — verified unpublished!)*
+* **#41 — LC 128:** Longest Consecutive Sequence *(O(n) sequence start set expansion)*
 * **#42 — LC 347 & LC 3692:** Top K Frequent Elements & Majority Frequency Characters *(Bucket sort / frequency grouping)*
 * **#43 — LC 169:** Majority Element *(Historical refresh — Boyer-Moore Majority Vote)*
 
@@ -59,7 +59,7 @@ We complete and publish **one cohesive algorithmic pattern at a time** before sw
 ### Batch 8: Dynamic Programming (1D, 0/1 Knapsack, Subsequence & 2D)
 * **#58 — LC 70 & LC 198:** Climbing Stairs & House Robber
 * **#59 — LC 416 & LC 494:** Partition Equal Subset Sum & Target Sum *(Newly solved 0/1 Knapsack pair!)*
-* **#60 — LC 139 & LC 322:** Word Break & Coin Change *(Historical refresh — unbounded knapsack)*
+* **#60 — LC 139 & LC 322:** Word Break & Coin Change *(Refreshed Dec 02 — unbounded knapsack)*
 * **#61 — LC 300 & LC 152:** Longest Increasing Subsequence & Maximum Product Subarray *(Historical refresh)*
 * **#62 — LC 62 & LC 877:** Unique Paths & Stone Game
 

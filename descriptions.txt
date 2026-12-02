@@ -679,3 +679,22 @@ We can solve this using prefix and suffix maximum arrays in O(n) time, but that 
 𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: The water level at any position is limited by the shorter of its tallest boundaries. By processing the side with the smaller running maximum, we already know the opposite side provides a boundary at least as tall. This lets us calculate trapped water without storing prefix or suffix arrays, achieving 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
 
 #Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟑 — 𝟑𝐒𝐮𝐦 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟓)
+
+Finding all 𝐮𝐧𝐢𝐪𝐮𝐞 𝐭𝐫𝐢𝐩𝐥𝐞𝐭𝐬 that sum to zero in an unsorted array is more challenging than finding a single pair, especially when duplicate values are involved.
+
+A brute-force approach takes O(n³) time. The challenge is to optimize the search without missing valid triplets or including duplicates.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐒𝐎𝐑𝐓𝐈𝐍𝐆 + 𝐅𝐈𝐗𝐄𝐃 𝐀𝐍𝐂𝐇𝐎𝐑 + 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 𝐒𝐨𝐫𝐭 & 𝐟𝐢𝐱 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐞𝐥𝐞𝐦𝐞𝐧𝐭: Sort the array and iterate through each index 𝒊 as the fixed first element. If 𝒏𝒖𝒎𝒔[𝒊] > 0, stop early since no remaining triplet can sum to zero.
+
+🔹 𝐒𝐞𝐚𝐫𝐜𝐡 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐫𝐞𝐦𝐚𝐢𝐧𝐢𝐧𝐠 𝐩𝐚𝐢𝐫: Initialize 𝒍𝒆𝒇𝒕 = 𝒊 + 1 and 𝒓𝒊𝒈𝒉𝒕 = 𝒏 - 1. Compare the triplet sum with zero and move the pointers inward based on whether the sum is smaller or larger.
+
+🔹 𝐒𝐤𝐢𝐩 𝐝𝐮𝐩𝐥𝐢𝐜𝐚𝐭𝐞𝐬: Skip repeated anchor values and, after finding a valid triplet, advance both pointers past duplicates to avoid adding the same combination again.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Sorting enables an 𝐎(𝐧𝟐) 𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧 by reducing the search to a fixed-anchor two-pointer scan. Duplicate values can be skipped in-place, keeping the search logic at 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding output and sorting overhead.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic

@@ -1,4 +1,5 @@
 ID,Title,Difficulty,Domain,Primary_Pattern,Sub_Pattern,Recency_Status,Post_Eligibility,Notes
+322,Coin Change,Med.,DSA,Dynamic Programming,Unbounded Knapsack Min Coins,"Recent (Refreshed Dec 02, 2026)",Post Eligible,Refreshed in Recent Submissions — Unbounded Knapsack DP Batch
 215,Kth Largest Element in an Array,Med.,DSA,Heaps,Min-Heap / Quickselect Top-K,Recent (Added Dec 01),Post Eligible,New Addition — Heaps Batch
 494,Target Sum,Med.,DSA,Dynamic Programming,0/1 Knapsack Subset Sum Count,Recent (Added Dec 01),Post Eligible,New Addition — 0/1 Knapsack DP Batch
 416,Partition Equal Subset Sum,Med.,DSA,Dynamic Programming,0/1 Knapsack Boolean Subset Sum,Recent (Added Dec 01),Post Eligible,New Addition — 0/1 Knapsack DP Batch
@@ -54,7 +55,7 @@ ID,Title,Difficulty,Domain,Primary_Pattern,Sub_Pattern,Recency_Status,Post_Eligi
 3,Longest Substring Without Repeating Characters,Med.,DSA,Sliding Window,Variable Window + Last-Seen HashMap,Recent (<= LC 125),Post Eligible,Recent Active Set — Post Eligible
 557,Reverse Words in a String III,Easy,DSA,Two Pointers / Strings,In-Place Word Reversal,Recent (<= LC 125),Post Eligible,Recent Active Set
 2149,Rearrange Array Elements by Sign,Med.,DSA,Arrays / Two Pointers,Sign-Parity Index Placement,Recent (<= LC 125),Post Eligible,Recent Active Set
-15,3Sum,Med.,DSA,Two Pointers,Sorting + Converging Triplet Sum,Recent (<= LC 125),Post Eligible,Recent Active Set — Post Eligible
+15,3Sum,Med.,DSA,Two Pointers,Sorting + Converging Triplet Sum,Recent (<= LC 125),Post Eligible,Accepted & Draft Ready for DSA #33 (Dec 02)
 146,LRU Cache,Med.,DSA,Design / Linked Lists,HashMap + Doubly Linked List LRU,Recent (<= LC 125),Post Eligible,Published (#1 — Oct 17)
 11,Container With Most Water,Med.,DSA,Two Pointers,Converging Greedy Container Width/Height,Recent (<= LC 125),Post Eligible,Published (#31 — Nov 30)
 31,Next Permutation,Med.,DSA,Arrays / Two Pointers,Pivot + Suffix Reversal Next Permutation,Recent (<= LC 125),Post Eligible,Recent Active Set
@@ -73,7 +74,7 @@ ID,Title,Difficulty,Domain,Primary_Pattern,Sub_Pattern,Recency_Status,Post_Eligi
 78,Subsets,Med.,DSA,Backtracking,Power Set Include/Exclude DFS,Recent (<= LC 125),Post Eligible,Recent Active Set
 1823,Find the Winner of the Circular Game,Med.,DSA,Simulation / Recursion,Josephus Circular Elimination,Recent (<= LC 125),Post Eligible,Recent Active Set
 877,Stone Game,Med.,DSA,Dynamic Programming / Game Theory,Interval DP / Parity Advantage,Recent (<= LC 125),Post Eligible,Recent Active Set
-42,Trapping Rain Water,Hard,DSA,Two Pointers,Converging Prefix/Suffix Max Trapping,Recent (<= LC 125),Post Eligible,Accepted & Draft Ready for DSA #32 (Dec 01)
+42,Trapping Rain Water,Hard,DSA,Two Pointers,Converging Prefix/Suffix Max Trapping,Recent (<= LC 125),Post Eligible,Published (#32 — Dec 02)
 283,Move Zeroes,Easy,DSA,Two Pointers,Read/Write Partition Zeros,Recent (<= LC 125),Post Eligible,Recent Active Set
 3936,Minimum Swaps to Move Zeros to End,Easy,DSA,Two Pointers,Adjacent Swaps / Partition Zeros,Recent (<= LC 125),Post Eligible,Recent Active Set
 151,Reverse Words in a String,Med.,DSA,Two Pointers / Strings,Word Tokenization & Reversal,Recent (<= LC 125),Post Eligible,Recent Active Set
@@ -97,7 +98,6 @@ ID,Title,Difficulty,Domain,Primary_Pattern,Sub_Pattern,Recency_Status,Post_Eligi
 13,Roman to Integer,Easy,DSA,Strings / Math,Roman Numeral Lookahead Mapping,Historical (2025 — Relearn Needed),Basic Warmup (Skip Standalone Post),Bring back when pattern batch requires
 169,Majority Element,Easy,DSA,Arrays / Boyer-Moore,Boyer-Moore Majority Vote,Historical (2025 — Relearn Needed),Post Eligible After Relearn,Bring back when pattern batch requires
 14,Longest Common Prefix,Easy,DSA,Strings,Vertical/Lexicographic Common Prefix,Historical (2025 — Relearn Needed),Basic Warmup (Skip Standalone Post),Bring back when pattern batch requires
-322,Coin Change,Med.,DSA,Dynamic Programming,Unbounded Knapsack Min Coins,Historical (2025 — Relearn Needed),Post Eligible After Relearn,Bring back when pattern batch requires
 191,Number of 1 Bits,Easy,DSA,Bit Manipulation,Brian Kernighan Set-Bit Count,Historical (2025 — Relearn Needed),Basic Warmup (Skip Standalone Post),Bring back when pattern batch requires
 190,Reverse Bits,Easy,DSA,Bit Manipulation,32-Bit Shift Reversal,Historical (2025 — Relearn Needed),Post Eligible After Relearn,Bring back when pattern batch requires
 572,Subtree of Another Tree,Easy,DSA,Trees,Subtree Structural Matching DFS,Historical (2025 — Relearn Needed),Post Eligible After Relearn,Bring back when pattern batch requires

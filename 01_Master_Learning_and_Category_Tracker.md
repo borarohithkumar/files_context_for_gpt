@@ -1,5 +1,5 @@
 # 01 — Master Learning & Category Tracker
-**Reconciled Date:** December 1, 2026 | **Total LeetCode Solved:** `150` (`82` Recent + `68` Historical)
+**Reconciled Date:** December 2, 2026 | **Total LeetCode Solved:** `150` (`83` Recent + `67` Historical)
 
 ---
 
@@ -20,10 +20,10 @@
 | 167 | Two Sum II - Input Array Is Sorted | Med | Recent (Refreshed) | Converging Sorted Pair Sum | Published (#29) |
 | 881 | Boats to Save People | Med | Recent (Nov 26) | Sort + Converging Greedy Pairing | Published (#30) |
 | 11 | Container With Most Water | Med | Recent | Converging Greedy Width/Height | Published (#31) |
-| 42 | Trapping Rain Water | Hard | Recent | Converging Left/Right Max Boundaries | **Draft Ready (#32 — Today)** |
-| 15 | 3Sum | Med | Recent | Sort + Converging Triplet Sum | **Next in Batch (#33 Candidate)** |
-| 125 | Valid Palindrome | Easy | Recent | Converging String Palindrome | **Batch Candidate (#34)** |
-| 977 | Squares of a Sorted Array | Easy | Historical (Relearn) | Converging Absolute Merge | **Batch Candidate (#34)** |
+| 42 | Trapping Rain Water | Hard | Recent | Converging Left/Right Max Boundaries | Published (#32) |
+| 15 | 3Sum | Med | Recent | Sort + Converging Triplet Sum | **Draft Ready (#33 — Today)** |
+| 125 | Valid Palindrome | Easy | Recent | Converging String Palindrome | **Next in Batch (#34 Candidate)** |
+| 977 | Squares of a Sorted Array | Easy | Historical (Relearn) | Converging Absolute Merge | **Next in Batch (#34 Candidate)** |
 | 344 | Reverse String | Easy | Historical (Relearn) | Converging In-Place Reversal | Warm-up / Combine |
 | 26 | Remove Duplicates from Sorted Array | Easy | Recent | Read/Write In-Place Deduplication | Published (#7) |
 | 283 | Move Zeroes | Easy | Recent | Read/Write Zero Partition | **Batch Candidate (#35)** |
@@ -123,7 +123,7 @@
 | 139 | Word Break | Med | Recent | 1D Prefix Segmentation DP | Post Candidate |
 | 416 | Partition Equal Subset Sum | Med | Recent (Added Dec 01) | 0/1 Knapsack Boolean Subset Sum | **Post Candidate (0/1 Knapsack Batch)** |
 | 494 | Target Sum | Med | Recent (Added Dec 01) | 0/1 Knapsack Subset Sum Count | **Post Candidate (0/1 Knapsack Batch)** |
-| 322 | Coin Change | Med | Historical (Relearn) | Unbounded Knapsack Min Coins | Relearn & Post Candidate |
+| 322 | Coin Change | Med | **Recent (Refreshed Dec 02)** | Unbounded Knapsack Min Coins | **Post Candidate (Unbounded Knapsack Batch)** |
 | 300 | Longest Increasing Subsequence | Med | Historical (Relearn) | Subsequence DP / Patience Sort | Relearn & Post Candidate |
 | 152 | Maximum Product Subarray | Med | Historical (Relearn) | Min/Max State Tracking DP | Relearn & Post Candidate |
 | 62 | Unique Paths | Med | Recent | 2D Grid Combinatorial DP | Post Candidate |
@@ -144,9 +144,9 @@
 | 55 | Jump Game | Med | Historical (Relearn) | Farthest Reachable Greedy | Relearn & Post Candidate |
 
 ### L. Heaps, Sorting, Matrix, Simulation, Strings, Bit Manipulation & Math (27 Problems)
-* **Heaps & Sorting:** `215` Kth Largest Element in an Array (Med, Recent — **Added Dec 01**), `295` Find Median from Data Stream (Hard, Historical), `912` Sort an Array (Med, Recent).
+* **Heaps & Sorting:** `215` Kth Largest Element in an Array (Med, Recent — Added Dec 01), `295` Find Median from Data Stream (Hard, Historical), `912` Sort an Array (Med, Recent).
 * **Matrix & Simulation:** `54` Spiral Matrix (Med, Historical), `48` Rotate Image (Med, Historical), `1823` Find the Winner of the Circular Game (Med, Recent), `3847` Find the Score Difference in a Game (Med, Recent).
-* **Bit Manipulation & XOR:** `338` Counting Bits (Easy, Recent), `268` Missing Number (Easy, **Recent — Refreshed**), `190` Reverse Bits (Easy, Historical), `191` Number of 1 Bits (Easy, Historical — Basic), `136` Single Number (Easy, Historical — Basic).
+* **Bit Manipulation & XOR:** `338` Counting Bits (Easy, Recent), `268` Missing Number (Easy, Recent — Refreshed), `190` Reverse Bits (Easy, Historical), `191` Number of 1 Bits (Easy, Historical — Basic), `136` Single Number (Easy, Historical — Basic).
 * **Strings & Palindromes:** `5` Longest Palindromic Substring (Med, Historical), `647` Palindromic Substrings (Med, Historical), `415` Add Strings (Easy, Recent), `14` Longest Common Prefix (Easy, Historical — Basic), `58` Length of Last Word (Easy, Recent — Basic), `13` Roman to Integer (Easy, Historical — Basic).
 * **Math & Number Theory:** `204` Count Primes (Med, Historical), `7` Reverse Integer (Med, Historical), `1404` Steps to Reduce Binary Number to One (Med, Historical), `9` Palindrome Number (Easy, Historical — Basic), `66` Plus One (Easy, Recent — Basic), `258` Add Digits (Easy, Historical — Basic), `1342` Steps to Reduce Number to Zero (Easy, Historical — Basic), `2235` Add Two Integers (Easy, Recent — Basic).
 
