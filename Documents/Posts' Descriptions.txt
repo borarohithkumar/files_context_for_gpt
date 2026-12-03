@@ -698,3 +698,22 @@ A brute-force approach takes O(n³) time. The challenge is to optimize the searc
 𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Sorting enables an 𝐎(𝐧𝟐) 𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧 by reducing the search to a fixed-anchor two-pointer scan. Duplicate values can be skipped in-place, keeping the search logic at 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding output and sorting overhead.
 
 #Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟒 — 𝐕𝐚𝐥𝐢𝐝 𝐏𝐚𝐥𝐢𝐧𝐝𝐫𝐨𝐦𝐞 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟐𝟓)
+
+A palindrome check becomes slightly more interesting when spaces and punctuation must be ignored and letter casing doesn't matter. The challenge is to compare only relevant characters without creating another string.
+
+A straightforward solution filters the alphanumeric characters into a new string and compares it with its reverse, requiring O(n) extra space. We can avoid that using two pointers moving inward from opposite ends.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬: Place 𝒍𝒆𝒇𝒕 at index 0` and 𝒓𝒊𝒈𝒉𝒕 at 𝒍𝒆𝒏(𝒔) - 1.
+
+🔹 𝐒𝐤𝐢𝐩 𝐢𝐫𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫𝐬: Move both pointers inward, skipping anything that isn't an ASCII letter (𝒂-𝒛, 𝑨-𝒁) or digit (0-9).
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐜𝐚𝐬𝐞-𝐢𝐧𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐞𝐥𝐲: Compare the characters after converting them to lowercase. If they differ, return 𝑭𝒂𝒍𝒔𝒆; otherwise, move both pointers inward and continue.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Skipping irrelevant characters on the fly lets us validate the palindrome without building a cleaned string or using extra data structures. Each pointer traverses the string at most once, giving 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
