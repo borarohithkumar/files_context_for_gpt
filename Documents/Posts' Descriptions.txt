@@ -717,3 +717,22 @@ A straightforward solution filters the alphanumeric characters into a new string
 𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Skipping irrelevant characters on the fly lets us validate the palindrome without building a cleaned string or using extra data structures. Each pointer traverses the string at most once, giving 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
 
 #Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟓 — 𝐒𝐪𝐮𝐚𝐫𝐞𝐬 𝐨𝐟 𝐚 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟗𝟕𝟕)
+
+A sorted array doesn't necessarily remain sorted after squaring its elements. Negative numbers can produce larger squares than positive numbers, so simply squaring each element still leaves us with another sorting problem.
+
+Instead of sorting again in O(n log n), we can use the original order to solve this in a single O(n) pass.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒 + 𝐑𝐄𝐕𝐄𝐑𝐒𝐄 𝐅𝐈𝐋𝐋
+
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬: Place 𝒍𝒆𝒇𝒕 at 0 and 𝒓𝒊𝒈𝒉𝒕 at 𝒏 - 1. Create an output array of the same length and start filling it from the last index.
+
+🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞 𝐯𝐚𝐥𝐮𝐞𝐬: Compare 𝒂𝒃𝒔(𝒏𝒖𝒎𝒔[𝒍𝒆𝒇𝒕]) and 𝒂𝒃𝒔(𝒏𝒖𝒎𝒔[𝒓𝒊𝒈𝒉𝒕]). The larger absolute value produces the larger square, so place it at the current output position and move the corresponding pointer inward.
+
+🔹 𝐅𝐢𝐥𝐥 𝐢𝐧 𝐫𝐞𝐯𝐞𝐫𝐬𝐞: Decrement the output index after each placement. Continue until all elements have been processed.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Since the input is sorted, the largest absolute value is always at one of its ends. Filling the output from right to left places the largest remaining square first, avoiding a separate sorting step. This gives 𝐎(𝐧) 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding the output array.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
