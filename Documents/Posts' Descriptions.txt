@@ -703,3 +703,22 @@ The original order gives us a faster route.
 The largest absolute value must be at one of the two ends of a sorted array. Filling 𝒐𝒑 from right to left therefore produces the sorted squares in one pass: 𝐎(𝐧) 𝐭𝐢𝐦𝐞 and 𝐎(𝐧) 𝐬𝐩𝐚𝐜𝐞 for the output, with 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞 beyond it.
 
 #Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟔 — 𝐌𝐨𝐯𝐞 𝐙𝐞𝐫𝐨𝐞𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟖𝟑)
+
+Moving zeroes to the end is easy. Moving them 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐝𝐢𝐬𝐭𝐮𝐫𝐛𝐢𝐧𝐠 𝐭𝐡𝐞 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞 𝐨𝐫𝐝𝐞𝐫 𝐨𝐟 𝐧𝐨𝐧-𝐳𝐞𝐫𝐨 𝐞𝐥𝐞𝐦𝐞𝐧𝐭𝐬—𝐨𝐫 𝐮𝐬𝐢𝐧𝐠 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐚𝐫𝐫𝐚𝐲 is the real challenge.
+
+Repeatedly shifting elements can take O(n²) time, while building a separate array costs O(n) extra space. A read/write approach avoids both.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐑𝐄𝐀𝐃 / 𝐖𝐑𝐈𝐓𝐄 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 𝐖𝐫𝐢𝐭𝐞 (𝒘): Initialize 𝒘 = 0 to mark the next position where a non-zero element belongs.
+
+🔹 𝐑𝐞𝐚𝐝 (𝒓): Scan 𝒏𝒖𝒎𝒔 from left to right. Skip zeroes; whenever a non-zero element is found, it's ready to be placed at the write position.
+
+🔹 𝐒𝐰𝐚𝐩 & 𝐚𝐝𝐯𝐚𝐧𝐜𝐞: Swap 𝒏𝒖𝒎𝒔[𝒘] and 𝒏𝒖𝒎𝒔[𝒓] only when 𝒘 != 𝒓, then increment 𝒘. This avoids unnecessary self-swaps.
+
+𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Before processing index 𝒓, the range 𝒏𝒖𝒎𝒔[𝒘:𝒓] contains only zeroes. This lets us move the next non-zero into position 𝒘 safely. Since 𝒓 scans from left to right, the original order of non-zero elements is preserved. This single pass gives 𝐎(𝐧) 𝐭𝐢𝐦𝐞 and 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic

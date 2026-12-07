@@ -1,65 +1,37 @@
 # 02 — DSA Post & Builder's Log
-**Last Updated:** December 3, 2026 | **Published Count:** `33` DSA Posts (Media-Verified) + `1` Builder's Log
+**Last Updated:** December 7, 2026 | **Published Count:** `35` DSA Posts + `1` Builder's Log
 
 ---
 
-## 1. Ready-to-Publish Draft: DSA Journey #34 (Today — Dec 03)
+## 1. Ready-to-Publish Draft: DSA Journey #36 (Today — Dec 07)
 
 ```text
-𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟒 — 𝐕𝐚𝐥𝐢𝐝 𝐏𝐚𝐥𝐢𝐧𝐝𝐫𝐨𝐦𝐞 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟏𝟐𝟓)
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟔 — 𝐌𝐨𝐯𝐞 𝐙𝐞𝐫𝐨𝐞𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟖𝟑)
 
-Continuing our Two Pointers series, Valid Palindrome applies converging pointers directly to string processing without allocating a cleaned copy of the input.
+Continuing our Two Pointers series, Move Zeroes shifts from converging boundary pointers to same-direction read/write pointers for in-place array partitioning.
 
-A straightforward approach filters alphanumeric characters into a new string and compares it with its reverse in O(n) extra space. Using two inward-moving pointers lets us validate the palindrome in-place in O(1) auxiliary space.
+Creating a new array or shifting elements one by one costs extra space or O(n²) operations. Using a write pointer alongside a read scan partitions all non-zero elements to the front in a single pass while preserving their relative order.
 
-𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒 (𝐈𝐍-𝐏𝐋𝐀𝐂𝐄 𝐅𝐈𝐋𝐓𝐄𝐑𝐈𝐍𝐆)
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐒𝐀𝐌𝐄-𝐃𝐈𝐑𝐄𝐂𝐓𝐈𝐎𝐍 𝐑𝐄𝐀𝐃/𝐖𝐑𝐈𝐓𝐄 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
 
-🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐛𝐨𝐮𝐧𝐝𝐚𝐫𝐲 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬: Place `left` at index `0` and `right` at the end of the string (`len(s) - 1`).
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐚 𝐰𝐫𝐢𝐭𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫: Track the next available position (`w = 0`) where a non-zero element should be placed.
 
-🔹 𝐒𝐤𝐢𝐩 𝐧𝐨𝐧-𝐚𝐥𝐩𝐡𝐚𝐧𝐮𝐦𝐞𝐫𝐢𝐜 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫𝐬: Advance `left` forward and `right` backward past any spaces or punctuation using an ASCII alphanumeric check (`'0'–'9'`, `'a'–'z'`, `'A'–'Z'`).
+🔹 𝐒𝐜𝐚𝐧 𝐰𝐢𝐭𝐡 𝐚 𝐫𝐞𝐚𝐝 𝐩𝐨𝐢𝐧𝐭𝐞𝐫: Iterate `r` through the array. Whenever `nums[r] != 0`, swap `nums[w]` and `nums[r]` (skipping redundant self-swaps when `w == r`) and advance `w`.
 
-🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐜𝐚𝐬𝐞-𝐢𝐧𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐞𝐥𝐲: Once both pointers rest on valid characters, compare `s[left].lower()` and `s[right].lower()`. Return `False` on the first mismatch; otherwise move both pointers inward until they meet.
+🔹 𝐏𝐚𝐫𝐭𝐢𝐭𝐢𝐨𝐧 𝐢𝐧-𝐩𝐥𝐚𝐜𝐞: Every swap pushes encountered zeroes toward the back automatically, removing the need for a second pass to fill trailing zeroes.
 
-𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: Because a palindrome reads identically from both ends, skipping irrelevant characters on the fly avoids building intermediate strings or regex buffers—keeping memory usage strictly constant.
-
-𝐂𝐨𝐦𝐩𝐥𝐞𝐱𝐢𝐭𝐲 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬:
-• Time Complexity: O(n) — each character in the string is visited at most once.
-• Auxiliary Space: O(1) — only two index pointers are maintained.
-
-#Python #DSA #LeetCode #TwoPointers #Strings #ProblemSolving #Coding #LearningInPublic
-```
-
----
-
-## 2. Queued Draft: DSA Journey #35 (Tomorrow — Dec 04)
-
-```text
-𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟓 — 𝐒𝐪𝐮𝐚𝐫𝐞𝐬 𝐨𝐟 𝐚 𝐒𝐨𝐫𝐭𝐞𝐝 𝐀𝐫𝐫𝐚𝐲 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟗𝟕𝟕)
-
-Continuing our Two Pointers series (1 problem per day), this problem shows how converging pointers can eliminate an O(n log n) sorting step when squaring a sorted array that contains negative numbers.
-
-Squaring every element and re-sorting takes O(n log n) time. Because the input array is already sorted in non-decreasing order, the largest squared values are guaranteed to sit at the two outer ends.
-
-𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒 + 𝐑𝐄𝐕𝐄𝐑𝐒𝐄 𝐅𝐈𝐋𝐋
-
-🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬 & 𝐰𝐫𝐢𝐭𝐞 𝐢𝐧𝐝𝐞𝐱: Place `left` at `0`, `right` at `n - 1`, and a write pointer at the last index of the output array.
-
-🔹 𝐂𝐨𝐦𝐩𝐚𝐫𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞 𝐦𝐚𝐠𝐧𝐢𝐭𝐮𝐝𝐞𝐬: At each step, compare `abs(nums[left])` and `abs(nums[right])`. Place the larger square at the current write position and move that pointer inward.
-
-🔹 𝐅𝐢𝐥𝐥 𝐟𝐫𝐨𝐦 𝐥𝐚𝐫𝐠𝐞𝐬𝐭 𝐭𝐨 𝐬𝐦𝐚𝐥𝐥𝐞𝐬𝐭: Decrement the write pointer after each placement until `left > right`, producing a sorted squared array in a single pass.
-
-𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: In a sorted array with negative values, magnitude decreases toward zero from both ends. Filling the output array from right to left lets us place the largest remaining square at each step without needing to reverse the result afterward.
+𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: Maintaining the invariant that all elements before `w` are non-zero in original order—and all elements between `w` and `r` are zeroes—lets a single swap advance the zero block in O(1) work per element.
 
 𝐂𝐨𝐦𝐩𝐥𝐞𝐱𝐢𝐭𝐲 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬:
-• Time Complexity: O(n) — every element is processed once.
-• Auxiliary Space: O(1) — excluding the required O(n) output array.
+• Time Complexity: O(n) — each element is inspected once by the read pointer.
+• Auxiliary Space: O(1) — all swaps happen in-place with two index variables.
 
 #Python #DSA #LeetCode #TwoPointers #Arrays #ProblemSolving #Coding #LearningInPublic
 ```
 
 ---
 
-## 3. Media-Verified DSA Journey Publication Ledger (`#1` to `#35`)
+## 2. Media-Verified DSA Journey Publication Ledger (`#1` to `#36`)
 
 | Post # | Date | Problem / Exercise | Media File | Pattern Batch | Status |
 |---:|---|---|---|---|---|
@@ -95,13 +67,14 @@ Squaring every element and re-sorting takes O(n log n) time. Because the input a
 | 30 | Nov 27 | LC 881 — Boats to Save People | `dsa30_20261127_151001.jpg` | Two Pointers | Published |
 | 31 | Nov 30 | LC 11 — Container With Most Water | `dsa31_20261130_080642.jpg` | Two Pointers | Published |
 | 32 | Dec 01 | LC 42 — Trapping Rain Water | `dsa32_20261201_110038.jpg` | Two Pointers (Hard Capstone) | Published |
-| 33 | Dec 02 | LC 15 — 3Sum | `dsa33_20261202_154500.jpg` | Two Pointers | **Published** |
-| **34** | **Dec 03** | **LC 125 — Valid Palindrome** | **Pending (`dsa34`)** | **Two Pointers** | **Accepted & Draft Ready (Today)** |
-| **35** | **Dec 04** | **LC 977 — Squares of a Sorted Array *(Refreshed)*** | **Pending (`dsa35`)** | **Two Pointers** | **Accepted & Draft Ready (Tomorrow)** |
+| 33 | Dec 02 | LC 15 — 3Sum | `dsa33_20261202_154500.jpg` | Two Pointers | Published |
+| 34 | Dec 03 | LC 125 — Valid Palindrome | `dsa34` | Two Pointers | **Published** |
+| 35 | Dec 04 | LC 977 — Squares of a Sorted Array *(Refreshed)* | `dsa35` | Two Pointers | **Published** |
+| **36** | **Dec 07** | **LC 283 — Move Zeroes** | **Pending (`dsa36`)** | **Two Pointers (Same-Direction)** | **Accepted & Draft Ready (Today)** |
 
 ---
 
-## 4. Builder's Log Ledger (Independent Series)
+## 3. Builder's Log Ledger (Independent Series)
 | Log # | Topic | Media File | Status |
 |---:|---|---|---|
 | 1 | TerMind-CLI Architecture & Hybrid NLP-to-Bash Design | `build1_20261023_155054.jpg` + `TerMind_Showcase_Video.mp4` | **Published** |
