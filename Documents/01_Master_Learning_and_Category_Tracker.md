@@ -1,9 +1,9 @@
 # 01 — Master Learning & Category Tracker
-**Reconciled Date:** December 3, 2026 | **Total LeetCode Solved:** `151` (`85` Recent + `66` Historical)
+**Reconciled Date:** December 7, 2026 | **Total LeetCode Solved:** `156` (`92` Recent + `64` Historical)
 
 ---
 
-## 1. Pattern-by-Pattern LeetCode Inventory (121 DSA + 30 SQL)
+## 1. Pattern-by-Pattern LeetCode Inventory (126 DSA + 30 SQL)
 
 ### A. Grid & Graph Traversal (5 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
@@ -22,15 +22,15 @@
 | 11 | Container With Most Water | Med | Recent | Converging Greedy Width/Height | Published (#31) |
 | 42 | Trapping Rain Water | Hard | Recent | Converging Left/Right Max Boundaries | Published (#32) |
 | 15 | 3Sum | Med | Recent | Sort + Converging Triplet Sum | Published (#33) |
-| 125 | Valid Palindrome | Easy | Recent (Re-solved Dec 03) | Converging String Palindrome | **Draft Ready (#34 — Today)** |
-| 977 | Squares of a Sorted Array | Easy | **Recent (Refreshed Dec 03)** | Converging Absolute-Value Merge | **Draft Ready (#35 — Tomorrow)** |
-| 344 | Reverse String | Easy | Historical (Relearn) | Converging In-Place Reversal | Warm-up (Skip Standalone) |
-| 26 | Remove Duplicates from Sorted Array | Easy | Recent | Read/Write In-Place Deduplication | Published (#7) |
-| 283 | Move Zeroes | Easy | Recent | Read/Write Zero Partition | **Next in Batch (#36 Candidate)** |
-| 3936 | Minimum Swaps to Move Zeros to End | Easy | Recent | Adjacent Swaps / Zero Partition | **Batch Candidate (#37)** |
-| 88 | Merge Sorted Array | Easy | Recent | Reverse Three-Pointer Merge | Published (#8) |
+| 125 | Valid Palindrome | Easy | Recent (Dec 03) | Converging String Palindrome | Published (#34) |
+| 977 | Squares of a Sorted Array | Easy | Recent (Refreshed Dec 03) | Converging Absolute-Value Merge | Published (#35) |
+| 283 | Move Zeroes | Easy | Recent (Re-solved Dec 07) | Read/Write In-Place Zero Partition | **Draft Ready (#36 — Today)** |
+| 3936 | Minimum Swaps to Move Zeros to End | Easy | Recent | Adjacent Swaps / Zero Partition | **Next in Batch (#37 Candidate)** |
 | 189 | Rotate Array | Med | Historical (Relearn) | Three-Step Reversal | **Batch Candidate (#38 — Relearn)** |
 | 31 | Next Permutation | Med | Recent | Pivot + Suffix Reversal | **Batch Candidate (#39)** |
+| 344 | Reverse String | Easy | Historical (Relearn) | Converging In-Place Reversal | Warm-up (Skip Standalone) |
+| 26 | Remove Duplicates from Sorted Array | Easy | Recent | Read/Write In-Place Deduplication | Published (#7) |
+| 88 | Merge Sorted Array | Easy | Recent | Reverse Three-Pointer Merge | Published (#8) |
 | 2149 | Rearrange Array Elements by Sign | Med | Recent | Sign-Parity Index Placement | Post Candidate |
 | 151 | Reverse Words in a String | Med | Recent | String Tokenization & Reversal | Post Candidate |
 | 557 | Reverse Words in a String III | Easy | Recent | In-Place Word Reversal | Warm-up (Skip Standalone) |
@@ -63,7 +63,7 @@
 | 992 | Subarrays with K Different Integers | Hard | Recent | AtMost(K) - AtMost(K-1) | **Batch 2 Candidate** |
 | 560 | Subarray Sum Equals K | Med | Recent | Running Prefix Sum + HashMap | Published (#15) |
 
-### E. Hashing, Frequency & Majority Vote (8 Problems)
+### E. Hashing, Frequency & Matrix Validation (9 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
 | 1 | Two Sum | Easy | Historical (Relearn) | Complement HashMap | Foundation |
@@ -73,18 +73,19 @@
 | 128 | Longest Consecutive Sequence | Med | Recent | Sequence Start Set Expansion | **Batch 3 Candidate** |
 | 347 | Top K Frequent Elements | Med | Recent | Frequency Map + Top-K | **Batch 3 Candidate** |
 | 3692 | Majority Frequency Characters | Easy | Recent | Frequency-Bucket Grouping | **Batch 3 Candidate** |
+| 36 | Valid Sudoku | Med | **Recent (Added Dec 07)** | Row/Col/3x3 Sub-box HashSet Validation | **Batch 3 Candidate** |
 | 169 | Majority Element | Easy | Historical (Relearn) | Boyer-Moore Majority Vote | **Batch 3 Candidate (Relearn)** |
 
 ### F. Linked Lists & LRU Design (8 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
-| 141 | Linked List Cycle | Easy | Recent | Floyd's Fast & Slow Pointers | Post Candidate |
-| 206 | Reverse Linked List | Easy | Recent | Iterative/Recursive Reversal | Post Candidate |
-| 21 | Merge Two Sorted Lists | Easy | Historical (Relearn) | Dummy Head Sorted Merge | Relearn & Post Candidate |
-| 19 | Remove Nth Node From End of List | Med | Historical (Relearn) | Fixed-Gap Two Pointers | Relearn & Post Candidate |
-| 143 | Reorder List | Med | Historical (Relearn) | Middle + Reverse + Interleave | Relearn & Post Candidate |
-| 2 | Add Two Numbers | Med | Recent | Digit-by-Digit Carry Addition | Post Candidate |
-| 23 | Merge k Sorted Lists | Hard | Historical (Relearn) | Min-Heap / Divide & Conquer | Relearn & Post Candidate |
+| 141 | Linked List Cycle | Easy | Recent | Floyd's Fast & Slow Pointers | **Batch 4 Candidate** |
+| 206 | Reverse Linked List | Easy | Recent | Iterative/Recursive Reversal | **Batch 4 Candidate** |
+| 21 | Merge Two Sorted Lists | Easy | Historical (Relearn) | Dummy Head Sorted Merge | **Batch 4 Candidate (Relearn)** |
+| 19 | Remove Nth Node From End of List | Med | **Recent (Refreshed Dec 07)** | Fixed-Gap Two Pointers | **Batch 4 Candidate (Refreshed)** |
+| 143 | Reorder List | Med | Historical (Relearn) | Middle + Reverse + Interleave | **Batch 4 Candidate (Relearn)** |
+| 2 | Add Two Numbers | Med | Recent | Digit-by-Digit Carry Addition | **Batch 4 Candidate** |
+| 23 | Merge k Sorted Lists | Hard | **Recent (Refreshed Dec 07)** | Min-Heap / Divide & Conquer | **Batch 4 Candidate (Refreshed)** |
 | 146 | LRU Cache | Med | Recent | HashMap + Doubly Linked List | Published (#1) |
 
 ### G. Stack & Design (3 Problems)
@@ -94,13 +95,14 @@
 | 150 | Evaluate Reverse Polish Notation | Med | Recent | Postfix Expression Stack | Post Candidate |
 | 155 | Min Stack | Med | Recent | Auxiliary Min-Tracking Stack | Post Candidate |
 
-### H. Trees (4 Problems)
+### H. Trees & Trie Design (5 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
 | 112 | Path Sum | Easy | Recent | Root-to-Leaf DFS | Post Candidate |
 | 572 | Subtree of Another Tree | Easy | Historical (Relearn) | Structural Tree Matching | Relearn & Post Candidate |
 | 297 | Serialize and Deserialize Binary Tree | Hard | Historical (Relearn) | Preorder/BFS Tree Codec | Relearn & Post Candidate |
 | 968 | Binary Tree Cameras | Hard | Recent | Postorder Greedy State DP | Post Candidate |
+| 208 | Implement Trie (Prefix Tree) | Med | **Recent (Added Dec 07)** | Prefix Tree Node & Search Design | **Post Candidate (Trees & Design)** |
 
 ### I. Backtracking (8 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
@@ -114,20 +116,22 @@
 | 47 | Permutations II | Med | Recent | Unique Permutations DFS | Post Candidate |
 | 51 | N-Queens | Hard | Recent | Constraint Pruning Backtracking | Post Candidate |
 
-### J. Dynamic Programming & Game Theory (12 Problems)
+### J. Dynamic Programming & Game Theory (14 Problems)
 | ID | Problem | Diff | Recency | Sub-Pattern | Post Status |
 |---:|---|---|---|---|---|
 | 509 | Fibonacci Number | Easy | Recent | 1D Base Recurrence | Warm-up (Skip Standalone) |
-| 70 | Climbing Stairs | Easy | Recent | 1D Staircase DP | Post Candidate |
-| 198 | House Robber | Med | Recent | 1D Take/Skip DP | Post Candidate |
-| 139 | Word Break | Med | Recent | 1D Prefix Segmentation DP | Post Candidate |
+| 70 | Climbing Stairs | Easy | Recent | 1D Staircase DP | Post Candidate (1D DP) |
+| 746 | Min Cost Climbing Stairs | Easy | **Recent (Added Dec 07)** | 1D Min-Cost Staircase DP | **Post Candidate (1D DP)** |
+| 198 | House Robber | Med | Recent | 1D Take/Skip DP | Post Candidate (1D DP) |
+| 139 | Word Break | Med | Recent | 1D Prefix Segmentation DP | Post Candidate (1D DP) |
 | 416 | Partition Equal Subset Sum | Med | Recent (Added Dec 01) | 0/1 Knapsack Boolean Subset Sum | Post Candidate (0/1 Knapsack) |
 | 494 | Target Sum | Med | Recent (Added Dec 01) | 0/1 Knapsack Subset Sum Count | Post Candidate (0/1 Knapsack) |
 | 322 | Coin Change | Med | Recent (Refreshed Dec 02) | Unbounded Knapsack Min Coins | Post Candidate (Unbounded Knapsack) |
 | 300 | Longest Increasing Subsequence | Med | Historical (Relearn) | Subsequence DP / Patience Sort | Relearn & Post Candidate |
 | 152 | Maximum Product Subarray | Med | Historical (Relearn) | Min/Max State Tracking DP | Relearn & Post Candidate |
 | 62 | Unique Paths | Med | Recent | 2D Grid Combinatorial DP | Post Candidate (2D Grid DP) |
-| 64 | Minimum Path Sum | Med | **Recent (Added Dec 03)** | 2D Grid Minimum Path Sum DP | **Post Candidate (2D Grid DP)** |
+| 64 | Minimum Path Sum | Med | Recent (Added Dec 03) | 2D Grid Minimum Path Sum DP | Post Candidate (2D Grid DP) |
+| 72 | Edit Distance | Med | **Recent (Added Dec 07)** | 2D String Levenshtein Edit Distance DP | **Post Candidate (2D String DP)** |
 | 877 | Stone Game | Med | Recent | Interval DP / Math Parity | Post Candidate |
 
 ### K. Greedy & Intervals (10 Problems)
@@ -144,11 +148,11 @@
 | 2244 | Minimum Rounds to Complete All Tasks | Med | Recent | Frequency Modulo-3 Greedy | Post Candidate |
 | 55 | Jump Game | Med | Historical (Relearn) | Farthest Reachable Greedy | Relearn & Post Candidate |
 
-### L. Heaps, Sorting, Matrix, Simulation, Strings, Bit Manipulation & Math (27 Problems)
+### L. Heaps, Sorting, Matrix, Simulation, Strings, Bit Manipulation & Math (28 Problems)
 * **Heaps & Sorting:** `215` Kth Largest Element in an Array (Med, Recent — Added Dec 01), `295` Find Median from Data Stream (Hard, Historical), `912` Sort an Array (Med, Recent).
 * **Matrix & Simulation:** `54` Spiral Matrix (Med, Historical), `48` Rotate Image (Med, Historical), `1823` Find the Winner of the Circular Game (Med, Recent), `3847` Find the Score Difference in a Game (Med, Recent).
 * **Bit Manipulation & XOR:** `338` Counting Bits (Easy, Recent), `268` Missing Number (Easy, Recent — Refreshed), `190` Reverse Bits (Easy, Historical), `191` Number of 1 Bits (Easy, Historical — Basic), `136` Single Number (Easy, Historical — Basic).
-* **Strings & Palindromes:** `5` Longest Palindromic Substring (Med, Historical), `647` Palindromic Substrings (Med, Historical), `415` Add Strings (Easy, Recent), `14` Longest Common Prefix (Easy, Historical — Basic), `58` Length of Last Word (Easy, Recent — Basic), `13` Roman to Integer (Easy, Historical — Basic).
+* **Strings & Palindromes:** `5` Longest Palindromic Substring (Med, Historical), `647` Palindromic Substrings (Med, Historical), `415` Add Strings (Easy, Recent), `521` Longest Uncommon Subsequence I (Easy, **Recent — Added Dec 07 — Basic Warm-up**), `14` Longest Common Prefix (Easy, Historical — Basic), `58` Length of Last Word (Easy, Recent — Basic), `13` Roman to Integer (Easy, Historical — Basic).
 * **Math & Number Theory:** `204` Count Primes (Med, Historical), `7` Reverse Integer (Med, Historical), `1404` Steps to Reduce Binary Number to One (Med, Historical), `9` Palindrome Number (Easy, Historical — Basic), `66` Plus One (Easy, Recent — Basic), `258` Add Digits (Easy, Historical — Basic), `1342` Steps to Reduce Number to Zero (Easy, Historical — Basic), `2235` Add Two Integers (Easy, Recent — Basic).
 
 ### M. SQL Track (30 Historical Problems — Separate from DSA Posts)
