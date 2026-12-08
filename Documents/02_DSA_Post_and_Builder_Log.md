@@ -1,37 +1,37 @@
 # 02 — DSA Post & Builder's Log
-**Last Updated:** December 7, 2026 | **Published Count:** `35` DSA Posts + `1` Builder's Log
+**Last Updated:** December 8, 2026 | **Published Count:** `36` DSA Posts + `1` Builder's Log
 
 ---
 
-## 1. Ready-to-Publish Draft: DSA Journey #36 (Today — Dec 07)
+## 1. Ready-to-Publish Draft: DSA Journey #37 (Today — Dec 08)
 
 ```text
-𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟔 — 𝐌𝐨𝐯𝐞 𝐙𝐞𝐫𝐨𝐞𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟖𝟑)
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟕 — 𝐌𝐢𝐧𝐢𝐦𝐮𝐦 𝐒𝐰𝐚𝐩𝐬 𝐭𝐨 𝐌𝐨𝐯𝐞 𝐙𝐞𝐫𝐨𝐬 𝐭𝐨 𝐄𝐧𝐝 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟑𝟗𝟑𝟔)
 
-Continuing our Two Pointers series, Move Zeroes shifts from converging boundary pointers to same-direction read/write pointers for in-place array partitioning.
+Continuing our Two Pointers series right after Move Zeroes, this problem shifts the goal from modifying the array in-place to counting the minimum number of swaps needed to push all zeroes to the end.
 
-Creating a new array or shifting elements one by one costs extra space or O(n²) operations. Using a write pointer alongside a read scan partitions all non-zero elements to the front in a single pass while preserving their relative order.
+Because any two elements can be swapped directly, we don't need to simulate every shift—we only need to pair each misplaced zero on the left with a misplaced non-zero element on the right.
 
-𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐒𝐀𝐌𝐄-𝐃𝐈𝐑𝐄𝐂𝐓𝐈𝐎𝐍 𝐑𝐄𝐀𝐃/𝐖𝐑𝐈𝐓𝐄 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎-𝐏𝐎𝐈𝐍𝐓𝐄𝐑 𝐏𝐀𝐈𝐑𝐈𝐍𝐆
 
-🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐚 𝐰𝐫𝐢𝐭𝐞 𝐩𝐨𝐢𝐧𝐭𝐞𝐫: Track the next available position (`w = 0`) where a non-zero element should be placed.
+🔹 𝐈𝐧𝐢𝐭𝐢𝐚𝐥𝐢𝐳𝐞 𝐨𝐩𝐩𝐨𝐬𝐢𝐭𝐞-𝐞𝐧𝐝 𝐩𝐨𝐢𝐧𝐭𝐞𝐫𝐬: Place `left` at index `0` and `right` at `len(nums) - 1`.
 
-🔹 𝐒𝐜𝐚𝐧 𝐰𝐢𝐭𝐡 𝐚 𝐫𝐞𝐚𝐝 𝐩𝐨𝐢𝐧𝐭𝐞𝐫: Iterate `r` through the array. Whenever `nums[r] != 0`, swap `nums[w]` and `nums[r]` (skipping redundant self-swaps when `w == r`) and advance `w`.
+🔹 𝐒𝐤𝐢𝐩 𝐚𝐥𝐫𝐞𝐚𝐝𝐲-𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧𝐞𝐝 𝐞𝐥𝐞𝐦𝐞𝐧𝐭𝐬: Advance `left` forward over non-zero values until it lands on a `0`, and move `right` backward over trailing `0`s until it lands on a non-zero value.
 
-🔹 𝐏𝐚𝐫𝐭𝐢𝐭𝐢𝐨𝐧 𝐢𝐧-𝐩𝐥𝐚𝐜𝐞: Every swap pushes encountered zeroes toward the back automatically, removing the need for a second pass to fill trailing zeroes.
+🔹 𝐂𝐨𝐮𝐧𝐭 𝐞𝐚𝐜𝐡 𝐦𝐢𝐬𝐩𝐥𝐚𝐜𝐞𝐝 𝐩𝐚𝐢𝐫: Whenever `left < right`, one swap resolves both positions simultaneously—increment `swaps` and move both pointers inward until they cross.
 
-𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: Maintaining the invariant that all elements before `w` are non-zero in original order—and all elements between `w` and `r` are zeroes—lets a single swap advance the zero block in O(1) work per element.
+𝐓𝐡𝐞 𝐊𝐞𝐲 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧: Every swap between the leftmost zero and the rightmost non-zero element places two elements into their final regions at once, guaranteeing the minimum possible number of swaps in a single linear pass.
 
 𝐂𝐨𝐦𝐩𝐥𝐞𝐱𝐢𝐭𝐲 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬:
-• Time Complexity: O(n) — each element is inspected once by the read pointer.
-• Auxiliary Space: O(1) — all swaps happen in-place with two index variables.
+• Time Complexity: O(n) — each element is visited at most once as the pointers converge.
+• Auxiliary Space: O(1) — only two index pointers and a swap counter are used.
 
 #Python #DSA #LeetCode #TwoPointers #Arrays #ProblemSolving #Coding #LearningInPublic
 ```
 
 ---
 
-## 2. Media-Verified DSA Journey Publication Ledger (`#1` to `#36`)
+## 2. Media-Verified DSA Journey Publication Ledger (`#1` to `#37`)
 
 | Post # | Date | Problem / Exercise | Media File | Pattern Batch | Status |
 |---:|---|---|---|---|---|
@@ -68,9 +68,10 @@ Creating a new array or shifting elements one by one costs extra space or O(n²)
 | 31 | Nov 30 | LC 11 — Container With Most Water | `dsa31_20261130_080642.jpg` | Two Pointers | Published |
 | 32 | Dec 01 | LC 42 — Trapping Rain Water | `dsa32_20261201_110038.jpg` | Two Pointers (Hard Capstone) | Published |
 | 33 | Dec 02 | LC 15 — 3Sum | `dsa33_20261202_154500.jpg` | Two Pointers | Published |
-| 34 | Dec 03 | LC 125 — Valid Palindrome | `dsa34` | Two Pointers | **Published** |
-| 35 | Dec 04 | LC 977 — Squares of a Sorted Array *(Refreshed)* | `dsa35` | Two Pointers | **Published** |
-| **36** | **Dec 07** | **LC 283 — Move Zeroes** | **Pending (`dsa36`)** | **Two Pointers (Same-Direction)** | **Accepted & Draft Ready (Today)** |
+| 34 | Dec 03 | LC 125 — Valid Palindrome | `dsa34` | Two Pointers | Published |
+| 35 | Dec 04 | LC 977 — Squares of a Sorted Array *(Refreshed)* | `dsa35` | Two Pointers | Published |
+| 36 | Dec 07 | LC 283 — Move Zeroes | `dsa36` | Two Pointers (Same-Direction) | **Published** |
+| **37** | **Dec 08** | **LC 3936 — Minimum Swaps to Move Zeros to End** | **Pending (`dsa37`)** | **Two Pointers (Zero Partition)** | **Accepted & Draft Ready (Today)** |
 
 ---
 

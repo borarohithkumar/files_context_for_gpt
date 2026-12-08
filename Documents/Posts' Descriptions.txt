@@ -35,7 +35,7 @@ My first instinct was to compare only consecutive intervals (𝒊 - 1 and 𝒊) 
 #Python #DSA #Amazon #GreedyAlgorithms #Intervals #InterviewPrep #LeetCode #ProblemSolving #Coding #LearningInPublic
 
 Rohith Kumar:
-𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑 — 𝐆𝐫𝐞𝐞𝐝𝐲 𝐀𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦𝐬 𝐢𝐧 𝐏𝐲𝐭𝐡𝐨𝐧
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑 — 𝐆𝐫𝐞𝐞𝐝𝐲 𝐀𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦𝐬
 
 When the budget is limited, spending it on the cheapest choices first can sometimes maximize how many choices we can make. The tricky part is recognizing when that local decision is also globally optimal.
 
@@ -49,7 +49,7 @@ This post connects the second coding question my friend shared from a recent �
 
 🔹 𝐀𝐥𝐥𝐨𝐜𝐚𝐭𝐞: Use the available budget on the smallest deficits first; stop when the next one cannot be covered.
 
-The interview question and LC 1833 have different stories, but the same useful idea: 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐭𝐡𝐞 𝐜𝐡𝐞𝐚𝐩𝐞𝐬𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭 𝐟𝐢𝐫𝐬𝐭 to maximize the number of completed choices within a budget.
+The interview question and LC 1833 have different stories, but the same useful idea: 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐭𝐡𝐞 𝐜𝐡𝐞𝐚𝐩𝐞𝐬𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭 𝐟𝐢𝐫𝐬𝐭.
 
 #Python #DSA #Amazon #GreedyAlgorithms #InterviewPrep #LeetCode #ProblemSolving #Coding #LearningInPublic
 
@@ -243,9 +243,7 @@ For each index, we need the product of everything to its left and everything to 
 
 🔹 𝐅𝐢𝐫𝐬𝐭 𝐩𝐚𝐬𝐬 — 𝐏𝐫𝐞𝐟𝐢𝐱: Move left to right. Store the product of elements before each index in 𝒐𝒑.
 
-🔹 𝐒𝐞𝐜𝐨𝐧𝐝 𝐩𝐚𝐬𝐬 — 𝐒𝐮𝐟𝐟𝐢𝐱: Move right to left. Multiply each 𝒐𝒑[𝒊] by the running product of elements after it.
-
-🔹 Update the suffix product after processing each position.
+🔹 𝐒𝐞𝐜𝐨𝐧𝐝 𝐩𝐚𝐬𝐬 — 𝐒𝐮𝐟𝐟𝐢𝐱: Move right to left. Multiply each 𝒐𝒑[𝒊] by the running product of elements after it, then update the suffix product after processing each position.
 
 The output array already holds the prefix products, so separate prefix and suffix arrays aren't needed. This handles zeros naturally and takes 𝐎(𝐧) 𝐭𝐢𝐦𝐞 with 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding the output array.
 
@@ -662,7 +660,7 @@ A brute-force approach checks every triplet in O(n³) time. Sorting lets us redu
 
 🔹 𝐒𝐤𝐢𝐩 𝐝𝐮𝐩𝐥𝐢𝐜𝐚𝐭𝐞𝐬: After finding a valid triplet, move both pointers and skip repeated values so the same combination isn't added again.
 
-Sorting turns the inner search into a linear two-pointer scan for each anchor, giving 𝐎(𝐧²) 𝐭𝐢𝐦𝐞. The scan uses 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding the output and Python sorting overhead.
+Sorting turns the inner search into a linear two-pointer scan for each anchor, giving 𝐎(𝐧²) 𝐭𝐢𝐦𝐞. The scan uses 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞, excluding the output.
 
 #Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
 
@@ -707,7 +705,7 @@ The largest absolute value must be at one of the two ends of a sorted array. Fil
 Rohith Kumar:
 𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟔 — 𝐌𝐨𝐯𝐞 𝐙𝐞𝐫𝐨𝐞𝐬 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟐𝟖𝟑)
 
-Moving zeroes to the end is easy. Moving them 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐝𝐢𝐬𝐭𝐮𝐫𝐛𝐢𝐧𝐠 𝐭𝐡𝐞 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞 𝐨𝐫𝐝𝐞𝐫 𝐨𝐟 𝐧𝐨𝐧-𝐳𝐞𝐫𝐨 𝐞𝐥𝐞𝐦𝐞𝐧𝐭𝐬—𝐨𝐫 𝐮𝐬𝐢𝐧𝐠 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐚𝐫𝐫𝐚𝐲 is the real challenge.
+Moving zeroes to the end is straightforward. The challenge is doing it 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐝𝐢𝐬𝐭𝐮𝐫𝐛𝐢𝐧𝐠 𝐭𝐡𝐞 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞 𝐨𝐫𝐝𝐞𝐫 𝐨𝐟 𝐧𝐨𝐧-𝐳𝐞𝐫𝐨 𝐞𝐥𝐞𝐦𝐞𝐧𝐭𝐬—𝐨𝐫 𝐮𝐬𝐢𝐧𝐠 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐚𝐫𝐫𝐚𝐲.
 
 Repeatedly shifting elements can take O(n²) time, while building a separate array costs O(n) extra space. A read/write approach avoids both.
 
@@ -715,10 +713,25 @@ Repeatedly shifting elements can take O(n²) time, while building a separate arr
 
 🔹 𝐖𝐫𝐢𝐭𝐞 (𝒘): Initialize 𝒘 = 0 to mark the next position where a non-zero element belongs.
 
-🔹 𝐑𝐞𝐚𝐝 (𝒓): Scan 𝒏𝒖𝒎𝒔 from left to right. Skip zeroes; whenever a non-zero element is found, it's ready to be placed at the write position.
+🔹 𝐑𝐞𝐚𝐝 (𝒓): Scan 𝒏𝒖𝒎𝒔 from left to right. Whenever a non-zero element is found, place it at the write position.
 
 🔹 𝐒𝐰𝐚𝐩 & 𝐚𝐝𝐯𝐚𝐧𝐜𝐞: Swap 𝒏𝒖𝒎𝒔[𝒘] and 𝒏𝒖𝒎𝒔[𝒓] only when 𝒘 != 𝒓, then increment 𝒘. This avoids unnecessary self-swaps.
 
-𝐊𝐞𝐲 𝐓𝐚𝐤𝐞𝐚𝐰𝐚𝐲: Before processing index 𝒓, the range 𝒏𝒖𝒎𝒔[𝒘:𝒓] contains only zeroes. This lets us move the next non-zero into position 𝒘 safely. Since 𝒓 scans from left to right, the original order of non-zero elements is preserved. This single pass gives 𝐎(𝐧) 𝐭𝐢𝐦𝐞 and 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+Before processing index 𝒓, the range 𝒏𝒖𝒎𝒔[𝒘:𝒓] contains only zeroes. This lets us place each non-zero safely while preserving its original order. This single pass gives 𝐎(𝐧) 𝐭𝐢𝐦𝐞 and 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
+
+#Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
+
+Rohith Kumar:
+𝐃𝐒𝐀 𝐉𝐨𝐮𝐫𝐧𝐞𝐲 #𝟑𝟕 — 𝐌𝐢𝐧𝐢𝐦𝐮𝐦 𝐒𝐰𝐚𝐩𝐬 𝐭𝐨 𝐌𝐨𝐯𝐞 𝐙𝐞𝐫𝐨𝐬 𝐭𝐨 𝐄𝐧𝐝 (𝐋𝐞𝐞𝐭𝐂𝐨𝐝𝐞 𝟑𝟗𝟑𝟔)
+
+In #36, I moved zeroes while preserving the order of non-zero elements. Here, that order doesn't matter, and we can swap any two positions—so 𝐨𝐧𝐞 𝐬𝐰𝐚𝐩 𝐜𝐚𝐧 𝐟𝐢𝐱 𝐛𝐨𝐭𝐡 𝐚 𝐦𝐢𝐬𝐩𝐥𝐚𝐜𝐞𝐝 𝐳𝐞𝐫𝐨 𝐚𝐧𝐝 𝐚 𝐦𝐢𝐬𝐩𝐥𝐚𝐜𝐞𝐝 𝐧𝐨𝐧-𝐳𝐞𝐫𝐨.
+
+𝐌𝐲 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡: 𝐂𝐎𝐍𝐕𝐄𝐑𝐆𝐈𝐍𝐆 𝐓𝐖𝐎 𝐏𝐎𝐈𝐍𝐓𝐄𝐑𝐒
+
+🔹 Initialize 𝒍 = 0 and 𝒓 = 𝒍𝒆𝒏(𝒏𝒖𝒎𝒔) - 1.
+
+🔹 Move 𝒍 forward over non-zeroes and 𝒓 backward over zeroes. Whenever 𝒍 < 𝒓, count one swap and move both pointers inward.
+
+Every zero found on the left must move to the end. Pairing it with a non-zero from the right fixes both positions in one swap, so counting these pairs gives the minimum. Since we only need the count, there's no need to modify 𝒏𝒖𝒎𝒔. The solution takes 𝐎(𝐧) 𝐭𝐢𝐦𝐞 and 𝐎(𝟏) 𝐚𝐮𝐱𝐢𝐥𝐢𝐚𝐫𝐲 𝐬𝐩𝐚𝐜𝐞.
 
 #Python #DSA #LeetCode #TwoPointers #ProblemSolving #Coding #LearningInPublic
